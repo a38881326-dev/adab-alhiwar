@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>استوديو بصمة حوار 🎙️✨ | درس آداب الحوار — الصف الأول المتوسط</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       🌟 البوابة السينمائية المبهرة قبل دخول الدرس (تجذب أنظار الطالبات فوراً!)
+       ======================================================================== -->
+  <section id="heroSplashSection" style="min-height:100vh; background:radial-gradient(circle at 20% 20%, rgba(236,72,153,0.32), transparent 40%), radial-gradient(circle at 80% 30%, rgba(20,184,166,0.25), transparent 42%), linear-gradient(135deg, #1E1B4B 0%, #500724 52%, #2E1065 100%); color:#FFFFFF; display:flex; align-items:center; justify-content:center; padding:32px 20px; position:relative; overflow:hidden;">
+    <!-- دوائر إضاءة خلفية ناعمة -->
+    <div style="position:absolute; width:380px; height:380px; border-radius:50%; background:rgba(251,191,36,0.12); filter:blur(70px); top:-80px; right:-80px; pointer-events:none;"></div>
+    <div style="position:absolute; width:420px; height:420px; border-radius:50%; background:rgba(236,72,153,0.16); filter:blur(80px); bottom:-100px; left:-80px; pointer-events:none;"></div>
+
+    <div style="max-width:1120px; width:100%; background:rgba(255,255,255,0.08); backdrop-filter:blur(18px); border:2px solid rgba(255,255,255,0.22); border-radius:32px; padding:34px; box-shadow:0 30px 70px rgba(0,0,0,0.45); position:relative; z-index:2;">
+      <!-- شريط علوي في البوابة -->
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:24px;">
+        <div style="display:inline-flex; align-items:center; gap:10px; background:rgba(239,68,68,0.22); border:1.5px solid #FCA5A5; padding:6px 16px; border-radius:999px; font-weight:900; font-size:0.92rem;">
+          <span style="width:10px; height:10px; border-radius:50%; background:#EF4444; display:inline-block; box-shadow:0 0 10px #EF4444;"></span>
+          <span>بث تفاعلي مباشر · استوديو بصمة حوار 🎙️</span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <span style="background:rgba(255,255,255,0.14); padding:6px 14px; border-radius:999px; font-size:0.86rem; font-weight:800;">📚 الدراسات الاجتماعية · أول متوسط</span>
+          <span style="background:rgba(251,191,36,0.2); border:1px solid rgba(251,191,36,0.5); color:#FDE68A; padding:6px 14px; border-radius:999px; font-size:0.86rem; font-weight:800;">الوحدة الثامنة: الحوار · الدرس ٣٤ (ص ٢٤٦–٢٤٨)</span>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items:center; gap:28px;">
+        <!-- العمود الأيمن: العنوان، التشويق، وإدخال اسم الفصل/المحاورة -->
+        <div>
+          <div style="color:#FDE68A; font-weight:900; font-size:1.05rem; margin-bottom:8px;">✨ تجربة تعلم استثنائية بالألعاب والنقد والتفكير الإبداعي</div>
+          <h1 style="font-size:2.45rem; font-weight:900; line-height:1.28; margin-bottom:14px;">
+            برنامج «بصمة حوار»:<br />
+            <span style="background:linear-gradient(90deg,#FDE68A,#F9A8D4,#5EEAD4); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">أسرار الإقناع وآداب الحوار الراقي</span>
+          </h1>
+          <p style="font-size:1.08rem; color:#E2E8F0; font-weight:600; margin-bottom:20px;">
+            مرحباً بكنّ يا نجمات الصف الأول المتوسط في استوديو الإذاعة المدرسية! المايك الذهبي بانتظار عقولكنّ الناقدة؛ فهل تملكن شفرة تحويل الخلاف إلى حوار راقٍ ومقنع؟
+          </p>
+
+          <!-- حقل تخصيص اسم الفصل أو المحاورة -->
+          <div style="background:rgba(15,23,42,0.45); border:1.5px solid rgba(255,255,255,0.2); padding:16px; border-radius:20px; margin-bottom:20px;">
+            <label for="heroStudentName" style="display:block; font-size:0.92rem; font-weight:800; color:#FBCFE8; margin-bottom:8px;">
+              👑 سجّلي اسم فصلكِ المبدع أو اسم حاملة المايك اليوم:
+            </label>
+            <input id="heroStudentName" type="text" value="نجمات أول متوسط المبدعات"
+              style="width:100%; padding:12px 16px; border-radius:12px; border:2px solid #F472B6; background:rgba(255,255,255,0.95); color:#1E1B4B; font-family:inherit; font-size:1.05rem; font-weight:800; outline:none;" />
+          </div>
+
+          <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+            <button id="enterStudioBtn" class="btn-primary" style="font-size:1.15rem; padding:15px 32px; background:linear-gradient(135deg,#F59E0B,#EC4899,#7C3AED); box-shadow:0 12px 30px rgba(236,72,153,0.45);">
+              <span>🎙️ افتحي المايك وابدئي البث التفاعلي!</span>
+              <span>✨</span>
+            </button>
+            <a href="أوراق_عمل_آداب_الحوار_للطباعة.html" target="_blank" style="color:#FDE68A; font-weight:800; text-decoration:none; padding:10px 16px; border-radius:999px; border:1.5px solid rgba(253,230,138,0.45); font-size:0.92rem;">
+              🖨️ أوراق العمل الأربع للطباعة
+            </a>
+          </div>
+        </div>
+
+        <!-- العمود الأيسر: البطاقة البصرية الساحرة للمقدمة ليان والاستوديو -->
+        <div style="text-align:center;">
+          <div style="position:relative; display:inline-block; max-width:420px; width:100%;">
+            <img src="assets/host-layan.jpg" alt="ليان مقدمة بودكاست بصمة حوار"
+              style="width:100%; border-radius:28px; border:4px solid rgba(253,230,138,0.75); box-shadow:0 20px 50px rgba(0,0,0,0.45); display:block;" />
+            <div style="margin-top:-26px; position:relative; z-index:3; background:linear-gradient(135deg,#FFFFFF,#FDF2F8); color:#1E1B4B; border-radius:18px; padding:14px 18px; mx:auto; width:92%; margin-right:auto; margin-left:auto; box-shadow:0 12px 26px rgba(0,0,0,0.25); border:2px solid #F472B6;">
+              <div style="font-weight:900; color:var(--berry-700); font-size:1rem;">🎙️ المذيعة ليان — زميلة الصف الأول المتوسط:</div>
+              <div style="font-size:0.92rem; font-weight:700; color:var(--ink-700);">«أهلاً بصاحبات الفكر الراقي! جهّزن مهارات النقد، فلدينا اليوم ٦ ألعاب تفاعلية وتحدي المايك الذهبي!»</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       شريط التنقل العلوي الذكي المساند للمعلمة والطالبات
+       ======================================================================== -->
+  <header class="studio-navbar">
+    <div class="brand-cluster">
+      <div class="live-mic-orb" id="showHeroBtn" title="العودة لبوابة الاستوديو" style="cursor:pointer;">
+        🎙️
+        <span class="live-dot">LIVE</span>
+      </div>
+      <div class="brand-titles">
+        <h1>استوديو بصمة حوار · آداب الحوار <span class="soundwave-mini"><span></span><span></span><span></span><span></span><span></span></span></h1>
+        <div class="brand-subtitle">الدراسات الاجتماعية · أول متوسط · الوحدة ٨: الحوار · الدرس ٣٤ (ص ٢٤٦–٢٤٨)</div>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <div class="points-pill" id="pointsPill" title="رصيد نقاط التألق الحواري">
+        <span>🌟</span>
+        <span id="pointsCount">0</span>
+        <span>نقطة</span>
+      </div>
+
+      <button class="tool-pill berry" data-open-modal="randomPickerModal" title="الأعواد المثلجة للاختيار العشوائي العادل">
+        <span>🥢</span><span>الأعواد العشوائية</span>
+      </button>
+
+      <button class="tool-pill gold" data-open-modal="timerModal" title="مؤقت الأنشطة بصوت الجرس">
+        <span>⏱️</span><span>المؤقت</span>
+      </button>
+
+      <button class="tool-pill mint" data-open-modal="conceptMapModal" title="خريطة مفاهيم الدرس الكاملة">
+        <span>🗺️</span><span>خريطة الدرس</span>
+      </button>
+
+      <button class="tool-pill violet" data-open-modal="badgesModal" title="حقيبة أوسمة المحاورة البارعة">
+        <span>🏅</span><span>أوسمتي (<span id="badgesEarnedCount">0</span>/6)</span>
+      </button>
+
+      <button class="icon-circle-btn" id="toggleSoundBtn" title="تشغيل / كتم المؤثرات الصوتية">🔊</button>
+      <button class="icon-circle-btn" id="toggleProjectorBtn" title="تكبير العرض للبروجكتر والسبورة الذكية">📽️</button>
+      <button class="icon-circle-btn" id="toggleFullscreenBtn" title="ملء الشاشة">⛶</button>
+      <button class="tool-pill berry" data-open-modal="teacherGuideModal" title="حقيبة المعلمة ونصوص مدرستي وبنود البطاقة الـ17">
+        <span>👩‍🏫</span><span>حقيبة المعلمة</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="progress-track">
+    <div class="progress-fill" id="mainProgressBar"></div>
+  </div>
+
+  <!-- ========================================================================
+       المسار التفاعلي الرئيسي (٧ محطات متسلسلة تغطي الـ ٤٥ دقيقة كاملة)
+       ======================================================================== -->
+  <main class="studio-container">
+
+    <section class="top-banner-card">
+      <div class="banner-verse-row">
+        <div class="quran-pill">
+          📖 قال تعالى: ﴿ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ۖ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ﴾ [النحل: ١٢٥]
+        </div>
+        <div class="lesson-timeline-badge">
+          ⏱️ زمن الحصة: ٤٥ دقيقة · بقيادة: <span class="dynamic-student-name">نجمات أول متوسط المبدعات</span>
+        </div>
+      </div>
+
+      <nav class="stations-strip" aria-label="محطات الدرس">
+        <button class="station-tab active" data-station="0"><span class="station-num">١</span> الافتتاح والتشخيص</button>
+        <button class="station-tab" data-station="1"><span class="station-num">٢</span> الهوك وفيديو عين والأهداف</button>
+        <button class="station-tab" data-station="2"><span class="station-num">٣</span> آداب الحوار (١–٤)</button>
+        <button class="station-tab" data-station="3"><span class="station-num">٤</span> الأخلاق والأساليب ورؤية ٢٠٣٠</button>
+        <button class="station-tab" data-station="4"><span class="station-num">٥</span> ألعاب النقد والتفكير العليا 🎮</button>
+        <button class="station-tab" data-station="5"><span class="station-num">٦</span> مجموعات التمايز الأربع</button>
+        <button class="station-tab" data-station="6"><span class="station-num">٧</span> تقويم الكتاب والمايك الذهبي 🏆</button>
+      </nav>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ١: الافتتاح والتشخيص القبلي (٥ دقائق)
+         ====================================================================== -->
+    <section class="station-view active" id="station-0">
+      <div class="host-banner">
+        <div class="host-avatar-wrap">
+          <img src="assets/host-layan.jpg" alt="ليان" class="host-avatar" />
+          <span class="host-mic-badge">🎙️ مذيعة الحلقة</span>
+        </div>
+        <div class="host-bubble">
+          <h3>أهلاً بكنّ يا <span class="dynamic-student-name">نجمات أول متوسط المبدعات</span> في استوديو «بصمة حوار»!</h3>
+          <p>نفتتح حصتنا المباركة بذكر الله، والدعاء لجنودنا البواسل، وتفعيل ميثاق الاستوديو، ثم نسترجع معاً خبراتنا في الدرس السابق قبل إطلاق البث المباشر!</p>
+        </div>
+      </div>
+
+      <!-- دعاء لجنودنا البواسل + القيمة الوطنية (ثابت إلزامي في عروض خيال) -->
+      <div class="grid-2" style="margin-bottom:24px;">
+        <div class="section-card featured-mint" style="margin-bottom:0;">
+          <div class="criteria-ribbon-row">
+            <span class="sticker-tag mint">🇸🇦 تعزيز الانتماء الوطني</span>
+            <span class="sticker-tag">⏱️ ١ دقيقة</span>
+          </div>
+          <h2 class="card-heading">🤲 دعاء لجنودنا البواسل المرابطين</h2>
+          <p style="font-size:1.05rem; font-weight:700; color:#065F46; background:#FFFFFF; padding:16px; border-radius:14px; border:1.5px solid #99F6E4;">
+            «اللهم احفظ وطننا المملكة العربية السعودية وولاة أمرنا، وانصر جنودنا البواسل المرابطين على الثغور، وسدّد رميهم، واحفظهم بحفظك، وأدم علينا نعمة الأمن والأمان واللُّحمة الوطنية.»
+          </p>
+        </div>
+
+        <!-- القوانين الصفية التفاعلية -->
+        <div class="section-card featured-violet" style="margin-bottom:0;">
+          <div class="criteria-ribbon-row">
+            <span class="sticker-tag">🤝 البند ١١: المهارات الاجتماعية والعاطفية</span>
+            <span class="sticker-tag berry">انقري للتعهد ✨</span>
+          </div>
+          <h2 class="card-heading">📜 ميثاق استوديو الحوار الصفي</h2>
+          <div class="grid-2" style="gap:10px;">
+            <div class="rule-pledge-card" style="background:#fff; border:2px solid #DDD6FE; border-radius:12px; padding:10px 12px; cursor:pointer;">
+              <div style="font-weight:900;">🎧 أستمع بإنصات</div>
+              <div class="pledge-check" style="font-size:0.8rem; color:var(--ink-500);">انقري للتعهد</div>
+            </div>
+            <div class="rule-pledge-card" style="background:#fff; border:2px solid #DDD6FE; border-radius:12px; padding:10px 12px; cursor:pointer;">
+              <div style="font-weight:900;">✋ أستأذن قبل الحديث</div>
+              <div class="pledge-check" style="font-size:0.8rem; color:var(--ink-500);">انقري للتعهد</div>
+            </div>
+            <div class="rule-pledge-card" style="background:#fff; border:2px solid #DDD6FE; border-radius:12px; padding:10px 12px; cursor:pointer;">
+              <div style="font-weight:900;">🤍 أحترم جميع الآراء</div>
+              <div class="pledge-check" style="font-size:0.8rem; color:var(--ink-500);">انقري للتعهد</div>
+            </div>
+            <div class="rule-pledge-card" style="background:#fff; border:2px solid #DDD6FE; border-radius:12px; padding:10px 12px; cursor:pointer;">
+              <div style="font-weight:900;">⏱️ ألتزم بوقت النشاط</div>
+              <div class="pledge-check" style="font-size:0.8rem; color:var(--ink-500);">انقري للتعهد</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- مراجعة الواجب وشريط الذكريات (الدرس ٣٣: أركان الحوار) + أرسلي سؤالاً -->
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">📋 البند ١٥ و١٦: تقويم تشخيصي + تقويم الأقران</span>
+          <span class="sticker-tag gold">🎞️ استراتيجية: شريط الذكريات + أرسلي سؤالاً</span>
+        </div>
+        <h2 class="card-heading">🎞️ شريط الذكريات — ربط بالدرس السابق (الدرس ٣٣: أركان الحوار ص ٢٤٢–٢٤٥)</h2>
+        <p style="font-weight:700; color:var(--ink-700); margin-bottom:16px;">
+          فكّري مع زميلتكِ ثم انقري على زر «كشف الإجابة» للتحقق من إجابتكنّ بعد المحاولة:
+        </p>
+
+        <div class="grid-3" style="margin-bottom:18px;">
+          <div style="background:#fff; border:2px solid #FBCFE8; border-radius:16px; padding:16px;">
+            <div style="font-weight:900; color:var(--berry-700); margin-bottom:8px;">١. ما الركنان الأساسيان اللذان يقوم عليهما أي حوار؟</div>
+            <button class="btn-soft" data-reveal-target="prevAns1">💡 اكشفي الإجابة بعد المحاولة</button>
+            <div id="prevAns1" class="reveal-box">
+              ✅ ركنا الحوار الأساسيان هما: <strong>(١) طرفا الحوار (المتحاوران)</strong>، و<strong>(٢) موضوع الحوار (القضية أو الفكرة)</strong>.
+            </div>
+          </div>
+
+          <div style="background:#fff; border:2px solid #FBCFE8; border-radius:16px; padding:16px;">
+            <div style="font-weight:900; color:var(--berry-700); margin-bottom:8px;">٢. من منطلقات الحوار «الإنصاف»؛ فماذا يعني؟</div>
+            <button class="btn-soft" data-reveal-target="prevAns2">💡 اكشفي الإجابة بعد المحاولة</button>
+            <div id="prevAns2" class="reveal-box">
+              ✅ <strong>الإنصاف:</strong> إعطاء الحق لصاحبه والاعتراف بصحة رأي الطرف الآخر متى قام على دليل صحيح.
+            </div>
+          </div>
+
+          <div style="background:#fff; border:2px solid #DDD6FE; border-radius:16px; padding:16px;">
+            <div style="font-weight:900; color:var(--violet-700); margin-bottom:8px;">🤝 استراتيجية «أرسلي سؤالاً» لزميلتكِ:</div>
+            <p style="font-size:0.92rem; font-weight:600; color:var(--ink-700); margin-bottom:8px;">توجّه «المعلمة الصغيرة» سؤالاً سريعاً لزميلتها: لماذا نحتاج للحوار في حياتنا اليومية؟</p>
+            <button class="btn-soft" data-reveal-target="prevAns3">💡 نموذج التغذية الراجعة</button>
+            <div id="prevAns3" class="reveal-box">
+              ✅ لأنه وسيلة حضارية لتبادل الأفكار، وفهم الآخرين، وحل المشكلات باحترام ومودة!
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:left;">
+          <button class="btn-primary" data-goto-station="1">انطلقي إلى المحطة ٢: الهوك التشويقي وفيديو الدرس ⬅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ٢: الخطّاف التشويقي (الهوك) + فيديو عين + القراءة الصامتة + KWL + الأهداف (٨ دقائق)
+         ====================================================================== -->
+    <section class="station-view" id="station-1">
+
+      <!-- الهوك التشويقي المبهر -->
+      <div class="section-card dark-studio">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag">🔥 الخطّاف الافتتاحي التشويقي (Hook)</span>
+          <span class="sticker-tag">🧠 البند ١٠ و١٤: التفكير الناقد وحل المشكلات</span>
+        </div>
+        <h2 class="card-heading">🔴 إنذار في الاستوديو! لماذا توقّف «المايك الذهبي» عن البث؟!</h2>
+        <p style="font-size:1.05rem; color:#E2E8F0; margin-bottom:18px;">
+          اجتمعت ٤ طالبات في قروب مجلس الصف الأول المتوسط لاختيار مبادرة الفصل، لكن فجأة تصادمت الموجات الصوتية وتوقّف التسجيل! شاهدي المشهد، ثم <strong>انقري لتشخيص الخلل الحواري في كل مداخلة صوتية</strong> لإعادة شحن المايك الذهبي وكشف سر حلقتنا!
+        </p>
+
+        <div style="margin-bottom:20px;">
+          <img src="assets/hook-chaos-vs-calm.jpg" alt="مقارنة الفوضى الحوارية بالحوار الهادئ" class="scene-illustration" style="max-height:360px;" />
+        </div>
+
+        <!-- شريط شحن المايك الذهبي -->
+        <div style="background:rgba(255,255,255,0.1); padding:14px 18px; border-radius:16px; margin-bottom:18px; border:1px solid rgba(253,230,138,0.35);">
+          <div style="display:flex; justify-content:space-between; font-weight:900; color:#FDE68A; margin-bottom:6px;">
+            <span>⚡ طاقة إعادة تشغيل المايك الذهبي:</span>
+            <span id="micChargeText">0%</span>
+          </div>
+          <div class="meter-bar-outer" style="background:rgba(255,255,255,0.15); border-color:rgba(255,255,255,0.3);">
+            <div class="meter-bar-inner" id="micChargeBar" style="width:0%; background:linear-gradient(90deg,#F59E0B,#10B981);"></div>
+          </div>
+        </div>
+
+        <!-- البطاقات الصوتية الأربع (تُولَّد من games.js) -->
+        <div class="grid-2" id="hookWavesContainer"></div>
+
+        <!-- استنتاج عنوان الدرس بعد حل الموجات الأربع -->
+        <div id="hookTitleReveal" style="display:none; margin-top:20px; background:linear-gradient(135deg,#065F46,#047857); border:2.5px solid #FBBF24; border-radius:20px; padding:22px; text-align:center;">
+          <div style="font-size:2.2rem;">🎙️✨🔓</div>
+          <h3 style="font-size:1.5rem; font-weight:900; color:#FDE68A; margin:6px 0;">عاد المايك الذهبي للعمل! استنتجتِ سرّ نجاح أي نقاش:</h3>
+          <p style="font-size:1.22rem; font-weight:900; color:#FFFFFF;">عنوان درسنا اليوم: «الدرس الرابع والثلاثون: آداب الحوار» (ص ٢٤٦)</p>
+        </div>
+      </div>
+
+      <!-- السؤال الافتتاحي للكتاب (ص ٢٤٦ نصاً) -->
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">❓ مدخل الكتاب المدرسي ص ٢٤٦</span>
+          <span class="sticker-tag">💭 استراتيجية: العصف الذهني</span>
+        </div>
+        <h2 class="card-heading">📖 التساؤل المفتاحي في كتابكِ (ص ٢٤٦):</h2>
+        <blockquote style="background:#FFFFFF; border-right:5px solid var(--berry-600); padding:16px 20px; border-radius:14px; font-size:1.12rem; font-weight:800; color:var(--berry-900); margin-bottom:14px;">
+          «الحوار وسيلة تواصل بين الناس؛ ولذلك لا بد أن يقوم على آداب محددة تضمن تحقيق نتائجه واحترام جميع الأطراف، فما أبرز تلك الآداب؟ وما أهم أساليب الحوار؟»
+        </blockquote>
+        <button class="btn-soft" data-reveal-target="openingBookAns">💡 اكشفي خلاصة التوقع الأولي بعد عصفكنّ الذهني</button>
+        <div id="openingBookAns" class="reveal-box">
+          ✅ يقوم الحوار الناجح على <strong>٦ آداب رئيسة</strong> (العلم، التدرج والبدء بالأهم، الصدق والدليل، الموضوعية، الوضوح، والتزام أخلاق الحوار)، ويُعرض بـ <strong>٣ أساليب مميزة</strong> (الوصفي، الاستنتاجي، الاستفهامي).
+        </div>
+      </div>
+
+      <!-- فيديو قناة عين الرسمي (الصف المقلوب ودمج التعلم الإلكتروني) -->
+      <div class="section-card featured-violet">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag">🎬 البند ٧: دمج التعلم الإلكتروني والصف المقلوب</span>
+          <span class="sticker-tag mint">📺 قناة عين التعليمية الرسمية</span>
+        </div>
+        <h2 class="card-heading">🎬 محطة المشاهدة الذكية — شرح درس «آداب الحوار» من قناة عين</h2>
+        <p style="font-weight:700; color:var(--ink-700); margin-bottom:14px;">
+          🎯 <strong>مهمة المشاهدة المركّزة:</strong> تابعي المقطع بتركيز، واستخرجي منه <strong>نوعَي العلم</strong> في الحوار، ولماذا لا يُعدّ الانتصار للنفس هدفاً للمحاور الناجح!
+        </p>
+
+        <div style="position:relative; width:100%; padding-bottom:56.25%; border-radius:20px; overflow:hidden; border:3px solid #C4B5FD; box-shadow:0 12px 30px rgba(109,40,217,0.16); background:#0F172A; margin-bottom:16px;">
+          <iframe
+            src="https://www.youtube.com/embed/eE72RyCvx0s?rel=0"
+            title="درس آداب الحوار - قناة عين التعليمية"
+            style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <button class="btn-soft" data-reveal-target="videoTaskAns">✅ تحققي من إجابة مهمة المشاهدة</button>
+          <a href="https://www.youtube.com/watch?v=eE72RyCvx0s" target="_blank" rel="noopener noreferrer" class="btn-mint" style="text-decoration:none; font-size:0.9rem;">
+            🔗 فتح الفيديو مباشرة على يوتيوب (بديل سريع للشبكة)
+          </a>
+        </div>
+        <div id="videoTaskAns" class="reveal-box">
+          ✅ <strong>نوعا العلم في الحوار:</strong> (١) العلم بقضية الحوار، و(٢) العلم بالشخص المقابل ومكانته العلمية. ولا نقصد بالحوار الانتصار للنفس لأن الهدف الأسمى هو <strong>الوصول إلى الحقيقة (الموضوعية)</strong>.
+        </div>
+      </div>
+
+      <!-- القراءة الصامتة الموجهة + صور صفحات الكتاب الثلاث القابلة للتكبير -->
+      <div class="section-card">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag mint">📖 البند ٩: القراءة الصامتة الموجهة بمهمة</span>
+          <span class="sticker-tag gold">⏱️ دقيقتان (استخدمي مؤقت الأعلى)</span>
+        </div>
+        <h2 class="card-heading">📚 هيا نقرأ لنتعلم! — تصفّح صفحات الكتاب المدرسي (ص ٢٤٦ – ٢٤٨)</h2>
+        <p style="font-weight:700; color:var(--ink-700); margin-bottom:14px;">
+          افتحي كتابكِ ص ٢٤٦–٢٤٧ (أو انقري على أي صفحة بالأسفل لتكبيرها بوضوح كامل على الشاشة)، واقرئي قراءة صامتة لتحديد العناوين الستة لآداب الحوار:
+        </p>
+        <div class="grid-3">
+          <div style="text-align:center;">
+            <img src="assets/book-p246.png" alt="كتاب الطالبة صفحة 246" class="book-page-thumb" style="width:100%; max-height:290px; object-fit:contain; border-radius:14px; border:2px solid #CBD5E1; cursor:zoom-in; background:#fff; padding:6px;" />
+            <div style="font-weight:800; font-size:0.88rem; margin-top:6px; color:var(--berry-700);">🔍 صفحة ٢٤٦ (انقري للتكبير)</div>
+          </div>
+          <div style="text-align:center;">
+            <img src="assets/book-p247.png" alt="كتاب الطالبة صفحة 247" class="book-page-thumb" style="width:100%; max-height:290px; object-fit:contain; border-radius:14px; border:2px solid #CBD5E1; cursor:zoom-in; background:#fff; padding:6px;" />
+            <div style="font-weight:800; font-size:0.88rem; margin-top:6px; color:var(--berry-700);">🔍 صفحة ٢٤٧ (انقري للتكبير)</div>
+          </div>
+          <div style="text-align:center;">
+            <img src="assets/book-p248.png" alt="كتاب الطالبة صفحة 248" class="book-page-thumb" style="width:100%; max-height:290px; object-fit:contain; border-radius:14px; border:2px solid #CBD5E1; cursor:zoom-in; background:#fff; padding:6px;" />
+            <div style="font-weight:800; font-size:0.88rem; margin-top:6px; color:var(--berry-700);">🔍 صفحة ٢٤٨ — التقويم (انقري للتكبير)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- جدول التعلم التفاعلي KWL (بعد القراءة الصامتة وقبل الأهداف تماماً وفق القواعد الذهبية لمنهجية خيال!) -->
+      <div class="section-card featured-gold">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag gold">📊 البند ١٦: التقويم الذاتي (جدول التعلم KWL)</span>
+          <span class="sticker-tag">قبل إعلان الأهداف</span>
+        </div>
+        <h2 class="card-heading">🗂️ سجلّي بصمتكِ في جدول التعلم الذاتي (KWL)</h2>
+        <div class="grid-2">
+          <div style="background:#FFFFFF; padding:16px; border-radius:16px; border:2px solid #FCD34D;">
+            <h3 style="font-size:1.05rem; font-weight:900; color:#B45309; margin-bottom:8px;">🧠 ماذا أعرف سابقاً عن الحوار؟ (K)</h3>
+            <div style="display:flex; gap:8px;">
+              <input id="kwlKnowInput" type="text" placeholder="مثال: الحوار يقوم على طرفين وموضوع..." style="flex:1; padding:9px 12px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit;" />
+              <button id="kwlKnowBtn" data-input="kwlKnowInput" data-list="kwlKnowList" class="btn-soft">إضافة +</button>
+            </div>
+            <ul id="kwlKnowList" style="list-style:none; margin-top:8px;">
+              <li style="background:#FFFBEB; padding:8px 12px; border-radius:10px; border:1px solid #FDE68A; font-weight:700;">✨ الحوار وسيلة حضارية للتواصل وتبادل الآراء.</li>
+            </ul>
+          </div>
+
+          <div style="background:#FFFFFF; padding:16px; border-radius:16px; border:2px solid #C4B5FD;">
+            <h3 style="font-size:1.05rem; font-weight:900; color:var(--violet-700); margin-bottom:8px;">❓ ماذا أريد أن أتعلم اليوم؟ (W)</h3>
+            <div style="display:flex; gap:8px;">
+              <input id="kwlWantInput" type="text" placeholder="مثال: كيف أقنع غيري بهدوء ودون تعصب؟..." style="flex:1; padding:9px 12px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit;" />
+              <button id="kwlWantBtn" data-input="kwlWantInput" data-list="kwlWantList" class="btn-soft">إضافة +</button>
+            </div>
+            <ul id="kwlWantList" style="list-style:none; margin-top:8px;">
+              <li style="background:#F5F3FF; padding:8px 12px; border-radius:10px; border:1px solid #DDD6FE; font-weight:700;">✨ ما أبرز آداب الحوار؟ وكيف أختار الأسلوب الأنسب؟</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- الأهداف الموحدة (تظهر تدريجياً بالنقر — البند 5) -->
+      <div class="section-card featured-violet">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag">🎯 البند ٥: أهداف موحدة قابلة للقياس (انقري لكشف كل هدف تدريجياً)</span>
+          <span class="sticker-tag mint">⏱️ خارطة الحصة: ٤٥ د</span>
+        </div>
+        <h2 class="card-heading">🎯 أهداف رحلتنا في درس «آداب الحوار»</h2>
+        <p style="font-weight:700; color:var(--ink-500); margin-bottom:14px;">نتوقع منكِ يا محاوِرة المستقبل في نهاية الحصة أن تكوني قادرة على أن (انقري على البطاقات بالتتابع):</p>
+        <div class="grid-2" style="margin-bottom:16px;">
+          <div class="goal-step-card" style="background:#fff; border:2px dashed #A78BFA; border-radius:14px; padding:14px; cursor:pointer;">
+            <div style="font-weight:900; color:var(--violet-700);">🎙️ الهدف المعرفي (١) — انقري للكشف</div>
+            <div class="goal-hidden-text" style="display:none; margin-top:6px; font-weight:700;">توضّحي المقصود بالعلم في الحوار ونوعيه (العلم بقضية الحوار، والعلم بالشخص المقابل).</div>
+          </div>
+          <div class="goal-step-card" style="background:#fff; border:2px dashed #A78BFA; border-radius:14px; padding:14px; cursor:pointer;">
+            <div style="font-weight:900; color:var(--violet-700);">🎙️ الهدف المهاري الاستنتاجي (٢) — انقري للكشف</div>
+            <div class="goal-hidden-text" style="display:none; margin-top:6px; font-weight:700;">تستنتجي أثر التدرج والصدق والدليل والموضوعية والوضوح في نجاح الحوار وقبول الأفكار.</div>
+          </div>
+          <div class="goal-step-card" style="background:#fff; border:2px dashed #A78BFA; border-radius:14px; padding:14px; cursor:pointer;">
+            <div style="font-weight:900; color:var(--violet-700);">🎙️ الهدف التصنيفي النقدي (٣) — انقري للكشف</div>
+            <div class="goal-hidden-text" style="display:none; margin-top:6px; font-weight:700;">تصنّفي أخلاق الحوار الخمسة وتميّزي نقدياً بين السلوك الحواري البنّاء والسلوك المفسد للحوار.</div>
+          </div>
+          <div class="goal-step-card" style="background:#fff; border:2px dashed #A78BFA; border-radius:14px; padding:14px; cursor:pointer;">
+            <div style="font-weight:900; color:var(--violet-700);">🎙️ الهدف التطبيقي (٤) — انقري للكشف</div>
+            <div class="goal-hidden-text" style="display:none; margin-top:6px; font-weight:700;">تقارني بين أساليب الحوار الثلاثة (الوصفي، والاستنتاجي، والاستفهامي) وتطبّقيها في مواقف حياتية.</div>
+          </div>
+        </div>
+        <div class="goal-step-card" style="background:#ECFDF5; border:2px solid #34D399; border-radius:14px; padding:14px; margin-bottom:18px;">
+          <div style="font-weight:900; color:#065F46;">💚 الهدف القيمي والوجداني: الاعتزاز بأخلاق الحوار الإسلامي والوطني كالتواضع وحسن الاستماع والبعد عن التعصب في تعاملاتنا اليومية والرقمية.</div>
+        </div>
+
+        <div style="text-align:left;">
+          <button class="btn-primary" data-goto-station="2">انتقلي إلى المحطة ٣: بناء المفاهيم (آداب الحوار ١–٤) ⬅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ٣: العرض وبناء المفاهيم — آداب الحوار (١ إلى ٤) من ص ٢٤٦ كاملة نصاً وتفاعلياً
+         ====================================================================== -->
+    <section class="station-view" id="station-2">
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">📘 محتوى الكتاب المدرسي ص ٢٤٦ كاملاً</span>
+          <span class="sticker-tag">🧩 استراتيجية: جيكسو (خبيرات الحوار) + فكّر زاوج شارك</span>
+        </div>
+        <h2 class="card-heading">🌟 أولاً: أبرز آداب الحوار (الركائز الأربع الأولى — ص ٢٤٦)</h2>
+
+        <div style="margin-bottom:22px;">
+          <img src="assets/etiquette-knowledge-truth.jpg" alt="العلم والدليل وميزان الحقيقة" class="scene-illustration" />
+        </div>
+
+        <div class="grid-2">
+          <!-- الأدب ١: العلم -->
+          <div class="adab-card">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <span class="adab-num-badge">١</span>
+              <h3 style="font-size:1.25rem; font-weight:900; color:var(--berry-700);">العِلْم</h3>
+            </div>
+            <p style="font-weight:700; color:var(--ink-700); margin-bottom:10px;">
+              من آداب الحوار <strong>العلم</strong> الذي يشتمل على نوعين متكاملين، هما:
+            </p>
+            <div style="background:var(--berry-50); border-right:4px solid var(--berry-600); padding:11px 14px; border-radius:10px; margin-bottom:8px;">
+              <strong style="color:var(--berry-900);">أ) العلم بقضية الحوار:</strong><br />
+              وهو الإلمام بموضوع الحوار؛ ليتمكن المُحاوِر من النقاش وإثراء الحوار.
+            </div>
+            <div style="background:var(--violet-50); border-right:4px solid var(--violet-600); padding:11px 14px; border-radius:10px; margin-bottom:12px;">
+              <strong style="color:var(--violet-900);">ب) العلم بالشخص المقابل، ومكانته العلمية:</strong><br />
+              ليتمكن المُحاوِر من معرفة الطرف الآخر للحوار والاستعداد له.
+            </div>
+            <button class="btn-soft" data-reveal-target="adab1Q">🤔 سؤال تطبيقي: لماذا يختلف حواركِ مع طبيبة متخصصة عن حواركِ مع أختكِ الصغيرة؟</button>
+            <div id="adab1Q" class="reveal-box">
+              ✅ لأن <strong>العلم بالشخص المقابل ومكانته العلمية</strong> يجعلني أستعد لمحاورة الطبيبة بأسئلة علمية دقيقة، بينما أخاطب أختي الصغيرة بأمثلة مبسطة تناسب عمرها!
+            </div>
+          </div>
+
+          <!-- الأدب ٢: التدرج والبدء بالأهم -->
+          <div class="adab-card">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <span class="adab-num-badge">٢</span>
+              <h3 style="font-size:1.25rem; font-weight:900; color:var(--berry-700);">التدرج والبدء بالأهم</h3>
+            </div>
+            <p style="font-weight:700; color:var(--ink-700); margin-bottom:12px;">
+              التدرج <strong>مبدأ تربوي</strong> يعين على تحقيق الأهداف والغايات المنشودة، ويعطي النفس قبولاً للآراء والأفكار المطروحة.<br />
+              💎 <strong>القاعدة الحكيمة:</strong> «ومن الحكمة أن يبدأ المُحاوِر <strong>بالأصول ثم الفروع</strong>».
+            </p>
+            <div style="background:#FFFBEB; border:1.5px solid #FDE68A; padding:12px; border-radius:12px; margin-bottom:12px; font-size:0.94rem; font-weight:700;">
+              🪜 <strong>مثال من واقعنا المدرسي:</strong> عند التخطيط ليوم التطوع المدرسي، نتفق أولاً على <em>هدف المبادرة الأساسي</em> (الأصل)، ثم نناقش <em>تصميم البطاقات وتوزيع الطاولات</em> (الفروع)!
+            </div>
+            <button class="btn-soft" data-reveal-target="adab2Q">💡 استنتجي: ما أثر التدرج على نفس الطرف المقابل؟</button>
+            <div id="adab2Q" class="reveal-box">
+              ✅ يعين على تحقيق الغايات المنشودة، و<strong>يعطي النفس قبولاً مريحاً وتدريجياً</strong> للآراء والأفكار المطروحة دون نفور أو تشتت.
+            </div>
+          </div>
+
+          <!-- الأدب ٣: الصدق والدليل -->
+          <div class="adab-card">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <span class="adab-num-badge">٣</span>
+              <h3 style="font-size:1.25rem; font-weight:900; color:var(--berry-700);">الصدق والدليل</h3>
+            </div>
+            <p style="font-weight:700; color:var(--ink-700); margin-bottom:12px;">
+              يعتمد المُحاوِر الناجح في حواره على <strong>الصدق، والأدلة، والبراهين المقنعة</strong>.
+            </p>
+            <div style="background:var(--mint-50); border:1.5px solid #99F6E4; padding:12px; border-radius:12px; margin-bottom:12px; font-size:0.93rem; font-weight:700; color:var(--mint-700);">
+              🔗 <strong>تكامل مع المهارات الرقمية (البند ١٢):</strong> قبل الاستشهاد بأي معلومة من الإنترنت في حواركِ، تثبّتي من <strong>المصادر الرسمية الموثوقة</strong> (مثل وكالة الأنباء السعودية، وزارة التعليم، وزارة الصحة) ولا تنقلي الشائعات!
+            </div>
+            <button class="btn-soft" data-reveal-target="adab3Q">🔍 نقد سريع: أيّهما أقوى في الإقناع: «أشعر أن كلامي صحيح» أم «تثبت الإحصائية الرسمية كذا»؟</button>
+            <div id="adab3Q" class="reveal-box">
+              ✅ الاستشهاد بالإحصائية والدليل الصادق أقوى؛ لأن البرهان المقنع يخاطب العقل ويكسب ثقة المستمع!
+            </div>
+          </div>
+
+          <!-- الأدب ٤: الموضوعية -->
+          <div class="adab-card">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <span class="adab-num-badge">٤</span>
+              <h3 style="font-size:1.25rem; font-weight:900; color:var(--berry-700);">الموضوعية</h3>
+            </div>
+            <p style="font-weight:700; color:var(--ink-700); margin-bottom:12px;">
+              أن تكون <strong>الحقيقة هي الهدف</strong>، فليس المقصود من الحوار <strong>الانتصار للنفس</strong>.
+            </p>
+            <div style="background:#F5F3FF; border:1.5px solid #DDD6FE; padding:12px; border-radius:12px; margin-bottom:12px; font-size:0.93rem; font-weight:700;">
+              ⚖️ قال الإمام الشافعي -رحمه الله- مقولته الخالدة في أدب الحوار: <em>«ما ناظرتُ أحداً إلا وددتُ أن يظهر الله الحق على لسانه!»</em> — قمة الموضوعية!
+            </div>
+            <button class="btn-soft" data-reveal-target="adab4Q">🌟 علامَ يدلّ قبولكِ لرأي زميلتكِ حين يظهر معها الدليل؟</button>
+            <div id="adab4Q" class="reveal-box">
+              ✅ يدلّ على نضج العقل وقوة الثقة بالنفس والالتزام بـ <strong>الموضوعية</strong> لأن الهدف الوصول للحق لا الفوز الشخصي.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- نموذج فراير التفاعلي لمفهوم «الموضوعية» -->
+      <div class="section-card featured-violet">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag">🧩 استراتيجية: نموذج فراير للمفاهيم</span>
+          <span class="sticker-tag berry">🧠 البند ١٠: تحليل المفاهيم والتمييز النقدي</span>
+        </div>
+        <h2 class="card-heading">💎 نموذج فراير التفاعلي لمفهوم «الموضوعية في الحوار»</h2>
+        <div class="grid-2">
+          <div style="background:#fff; padding:16px; border-radius:14px; border:2px solid #C4B5FD;">
+            <strong style="color:var(--violet-700);">📘 ١. التعريف الدقيق (من الكتاب ص ٢٤٦):</strong>
+            <p style="font-weight:700; margin-top:4px;">أن تكون الحقيقة هي الهدف الأساس من الحوار، وليس الانتصار للنفس.</p>
+          </div>
+          <div style="background:#fff; padding:16px; border-radius:14px; border:2px solid #99F6E4;">
+            <strong style="color:var(--mint-700);">✨ ٢. الخصائص والمميزات:</strong>
+            <p style="font-weight:700; margin-top:4px;">الإنصاف، قبول الدليل الصحيح من أي طرف، ترك الأحكام المسبقة، هدوء النفس.</p>
+          </div>
+          <div style="background:#ECFDF5; padding:16px; border-radius:14px; border:2px solid #6EE7B7;">
+            <strong style="color:#065F46;">✅ ٣. مثال دالّ (ينطبق عليه المفهوم):</strong>
+            <p style="font-weight:700; margin-top:4px;">تتراجع طالبة عن اقتراحها بابتسامة بعد أن قدّمت زميلتها دليلاً علمياً أوضح وأصحّ.</p>
+          </div>
+          <div style="background:#FFF1F2; padding:16px; border-radius:14px; border:2px solid #FDA4AF;">
+            <strong style="color:#9F1239;">❌ ٤. لا مثال (يخالف المفهوم — انقديه!):</strong>
+            <p style="font-weight:700; margin-top:4px; margin-bottom:8px;">تصرّ طالبة على رأيها الخاطئ وترفض سماع البراهين حتى لا يقال إنها أخطأت.</p>
+            <button class="btn-soft" data-reveal-target="frayerCrit">🔍 لماذا يُعدّ هذا «لا مثال»؟</button>
+            <div id="frayerCrit" class="reveal-box">لأنها جعلت «الانتصار للنفس» هدفاً لها فوق الحقيقة فوقعت في التعصب للرأي!</div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px; text-align:left;">
+          <button class="btn-primary" data-goto-station="3">انتقلي إلى المحطة ٤: الوضوح وأخلاق وأساليب الحوار ورؤية ٢٠٣٠ ⬅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ٤: الوضوح + أخلاق الحوار + أساليب الحوار الثلاثة (ص ٢٤٧) + رؤية ٢٠٣٠ + الحساب
+         ====================================================================== -->
+    <section class="station-view" id="station-3">
+
+      <div class="section-card featured-mint">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag mint">📘 محتوى الكتاب المدرسي ص ٢٤٧ كاملاً</span>
+          <span class="sticker-tag">🎭 استراتيجية: لعب الأدوار + المذيعة الصغيرة</span>
+        </div>
+        <h2 class="card-heading">🌿 ثانياً: استكمال آداب الحوار (الوضوح والتزام أخلاق الحوار — ص ٢٤٧)</h2>
+
+        <div style="margin-bottom:22px;">
+          <img src="assets/etiquette-morals-listening.jpg" alt="جلسة حوارية راقية قائمة على حسن الاستماع والتواضع" class="scene-illustration" />
+        </div>
+
+        <div class="grid-2" style="margin-bottom:18px;">
+          <!-- الأدب ٥: الوضوح -->
+          <div class="adab-card">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <span class="adab-num-badge">٥</span>
+              <h3 style="font-size:1.25rem; font-weight:900; color:var(--mint-700);">الوضوح (🔗 تكامل مع لغتي الخالدة)</h3>
+            </div>
+            <p style="font-weight:700; color:var(--ink-700); margin-bottom:12px;">
+              إن <strong>حُسن التعبير وجودة العَرْض</strong> من عوامل نجاح الحوار؛ حيث يكون له الأثر الكبير في <strong>إيضاح الفكرة، وقبول الطرف الآخر لها</strong>.
+            </p>
+            <button class="btn-soft" data-reveal-target="adab5Q">💬 ما العلاقة السببية بين (جودة العرض) و(نتيجة الحوار)؟</button>
+            <div id="adab5Q" class="reveal-box">
+              ✅ كلما كانت العبارات واضحة ومرتبة وحسنة التعبير (السبب) ← اتضحت الفكرة في ذهن السامع وزاد قبوله لها (النتيجة)!
+            </div>
+          </div>
+
+          <!-- الأدب ٦: التزام أخلاق الحوار الخمسة -->
+          <div class="adab-card">
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <span class="adab-num-badge">٦</span>
+              <h3 style="font-size:1.25rem; font-weight:900; color:var(--berry-700);">التزام أخلاق الحوار (الخمسة)</h3>
+            </div>
+            <p style="font-weight:700; color:var(--ink-700); margin-bottom:10px;">يتحلّى المُحاوِر الراقي بخمسة أخلاق أصيلة نصّ عليها الكتاب (ص ٢٤٧):</p>
+            <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:8px;">
+              <div style="background:#FDF2F8; padding:9px 12px; border-radius:10px; font-weight:800; color:var(--berry-900);">🌸 ١. التواضع قولاً وعملاً.</div>
+              <div style="background:#F0FDFA; padding:9px 12px; border-radius:10px; font-weight:800; color:var(--mint-700);">🎧 ٢. حسن الاستماع.</div>
+              <div style="background:#F5F3FF; padding:9px 12px; border-radius:10px; font-weight:800; color:var(--violet-900);">🛡️ ٣. الأمانة في نقل الأفكار.</div>
+              <div style="background:#FFFBEB; padding:9px 12px; border-radius:10px; font-weight:800; color:#92400E;">🔉 ٤. اعتدال الصوت.</div>
+              <div style="grid-column:span 2; background:#ECFDF5; padding:9px 12px; border-radius:10px; font-weight:800; color:#065F46; text-align:center;">🕊️ ٥. البعد عن التعصب للرأي.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- مخطط أساليب الحوار الثلاثة التفاعلي (مطابق لمخطط الكتاب ص ٢٤٧ مع تعميق وتطبيق) -->
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">📊 مخطط الكتاب ص ٢٤٧: من أساليب الحوار</span>
+          <span class="sticker-tag">🧠 استراتيجية: المقارنة والنمذجة التطبيقية</span>
+        </div>
+        <h2 class="card-heading">🎨 ثالثاً: من أساليب الحوار الثلاثة (كيف نعرض أفكارنا بذكاء؟ — ص ٢٤٧)</h2>
+        <div style="margin-bottom:18px;">
+          <img src="assets/dialogue-styles-trio.jpg" alt="أساليب الحوار الثلاثة على مسرح الإذاعة المدرسية" class="scene-illustration" />
+        </div>
+        <p style="font-weight:700; color:var(--ink-700); margin-bottom:18px;">
+          ادرسي البطاقات الثلاث المطابقة لمخطط كتابكِ (ص ٢٤٧)، ثم انقري لتشاهدي مثالاً تطبيقياً حيّاً من استوديو البودكاست لكل أسلوب:
+        </p>
+
+        <div class="grid-3">
+          <!-- الأسلوب ١: الوصفي -->
+          <div style="background:linear-gradient(180deg,#FFFFFF,#FDF2F8); border:2.5px solid #F472B6; border-radius:20px; padding:20px; text-align:center;">
+            <div style="font-size:2.4rem; margin-bottom:6px;">📖✨</div>
+            <h3 style="font-size:1.22rem; font-weight:900; color:var(--berry-700); margin-bottom:8px;">١. الأسلوب الوصفي</h3>
+            <p style="font-weight:800; color:var(--ink-900); background:#fff; padding:12px; border-radius:12px; border:1px solid #FBCFE8; margin-bottom:12px;">
+              «الذي يقوم على <strong>سرد القصص، وضرب الأمثال</strong>.»
+            </p>
+            <button class="btn-soft" data-reveal-target="styleEx1">🎙️ مثال تطبيقي بالنقر</button>
+            <div id="styleEx1" class="reveal-box" style="text-align:right;">
+              💬 تسرد الطالبة قصة تاريخية عن حوار الملك عبدالعزيز -رحمه الله- أو تضرب مثلاً بخلية النحل المتعاونة لتوضيح أثر الاحترام.
+            </div>
+          </div>
+
+          <!-- الأسلوب ٢: الاستنتاجي -->
+          <div style="background:linear-gradient(180deg,#FFFFFF,#F5F3FF); border:2.5px solid #A78BFA; border-radius:20px; padding:20px; text-align:center;">
+            <div style="font-size:2.4rem; margin-bottom:6px;">💡🧩</div>
+            <h3 style="font-size:1.22rem; font-weight:900; color:var(--violet-700); margin-bottom:8px;">٢. الأسلوب الاستنتاجي</h3>
+            <p style="font-weight:800; color:var(--ink-900); background:#fff; padding:12px; border-radius:12px; border:1px solid #DDD6FE; margin-bottom:12px;">
+              «الذي يقوم على <strong>عرض القضية لإثارة الانتباه، وترك الاستنتاج للطرف الآخر</strong>.»
+            </p>
+            <button class="btn-soft" data-reveal-target="styleEx2">🎙️ مثال تطبيقي بالنقر</button>
+            <div id="styleEx2" class="reveal-box" style="text-align:right;">
+              💬 تعرض الطالبة تجربة فريقين: الأول تحاور بهدوء ففاز، والثاني تخاصم فخسر الوقت... وتترك لزميلاتها استنتاج القاعدة!
+            </div>
+          </div>
+
+          <!-- الأسلوب ٣: الاستفهامي -->
+          <div style="background:linear-gradient(180deg,#FFFFFF,#F0FDFA); border:2.5px solid #2DD4BF; border-radius:20px; padding:20px; text-align:center;">
+            <div style="font-size:2.4rem; margin-bottom:6px;">❓🌟</div>
+            <h3 style="font-size:1.22rem; font-weight:900; color:var(--mint-700); margin-bottom:8px;">٣. الأسلوب الاستفهامي</h3>
+            <p style="font-weight:800; color:var(--ink-900); background:#fff; padding:12px; border-radius:12px; border:1px solid #99F6E4; margin-bottom:12px;">
+              «الذي يقوم على <strong>الأسئلة</strong>.»
+            </p>
+            <button class="btn-soft" data-reveal-target="styleEx3">🎙️ مثال تطبيقي بالنقر</button>
+            <div id="styleEx3" class="reveal-box" style="text-align:right;">
+              💬 تطرح المحاورة سؤالاً ذكياً: «لو قاطعكِ شخص أثناء شرح فكرتكِ، كيف ستشعرين؟ وكيف تحبين أن يُنصت إليكِ الآخرون؟»
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- شريحة ربط رؤية المملكة ٢٠٣٠ (إلزامية بنموذج الربع الخالي المعتمد حرفياً!) -->
+      <div class="section-card" style="padding:0; border:none; background:transparent;">
+        <div class="vision-showcase">
+          <img src="assets/vision2030-dialogue.jpg" alt="قاعة التواصل الحضاري وأفق الرياض - رؤية 2030" class="vision-bg-img" />
+
+          <div class="vision-top-bar">
+            <div class="vision-green-pill">
+              🇸🇦 ربط برؤية ٢٠٣٠: مركز الملك عبدالعزيز للتواصل الحضاري — مجتمع حيوي
+            </div>
+            <div class="vision-logo-box">
+              <img src="assets/vision2030-logo.png" alt="شعار رؤية المملكة 2030" />
+            </div>
+          </div>
+
+          <div class="vision-bottom-overlay">
+            <div class="vision-line-1">ترتبط آداب الحوار وأساليبه ارتباطاً وثيقاً ببناء مجتمع متسامح ومتلاحم يحترم التنوع ويقدّم الحجة الراقية.</div>
+            <div class="vision-line-2">🌟 برنامج «مجتمع حيوي» · مبادرات مركز الملك عبدالعزيز للتواصل الحضاري وتمكين الشباب</div>
+            <div class="vision-line-3">نفخر بوطننا الذي جعل الحوار الراقي والتعايش والتواصل الحضاري رسالةً سعوديةً مشرقةً للعالم!</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- فرصة المهارة العددية والحسابية (البند ٩ الإلزامي في بطاقة الملاحظة الصفية!) -->
+      <div class="section-card featured-gold">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag gold">🔢 البند ٩: تنمية مهارة الحساب والأرقام داخل الدرس</span>
+          <span class="sticker-tag">📊 قراءة البيانات والنسب</span>
+        </div>
+        <h2 class="card-heading">📊 استطلاع «بصمة حوار» الرقمي — احسبي واستنتجي!</h2>
+        <p style="font-weight:700; color:var(--ink-700); margin-bottom:14px;">
+          أجرت المذيعة ليان تصويتاً على <strong>٣٠ طالبة</strong> في الصف الأول المتوسط حول أكثر أسلوب حواري يفضّلنه في الإذاعة الصباحية، فجاءت النتائج كالآتي:
+        </p>
+        <div class="grid-3" style="margin-bottom:16px; text-align:center;">
+          <div style="background:#fff; padding:14px; border-radius:14px; border:2px solid #F472B6;">
+            <div style="font-size:1.7rem; font-weight:900; color:var(--berry-700);">١٥ طالبة</div>
+            <div style="font-weight:800;">الأسلوب الوصفي (قصص وأمثال)</div>
+          </div>
+          <div style="background:#fff; padding:14px; border-radius:14px; border:2px solid #A78BFA;">
+            <div style="font-size:1.7rem; font-weight:900; color:var(--violet-700);">٩ طالبات</div>
+            <div style="font-weight:800;">الأسلوب الاستفهامي (أسئلة)</div>
+          </div>
+          <div style="background:#fff; padding:14px; border-radius:14px; border:2px solid #2DD4BF;">
+            <div style="font-size:1.7rem; font-weight:900; color:var(--mint-700);">؟ طالبات</div>
+            <div style="font-weight:800;">الأسلوب الاستنتاجي</div>
+          </div>
+        </div>
+
+        <p style="font-weight:900; color:var(--ink-900); margin-bottom:10px;">
+          🧮 التحدي العددي: كم عدد الطالبات اللواتي اخترن «الأسلوب الاستنتاجي»؟ وما النسبة المئوية لمن اخترن «الأسلوب الوصفي» من إجمالي الـ ٣٠ طالبة؟
+        </p>
+        <div class="grid-3">
+          <button class="choice-btn math-opt-btn" data-correct="true"><span>٦ طالبات للاستنتاجي · و٥٠٪ للوصفي</span><span>🔢</span></button>
+          <button class="choice-btn math-opt-btn" data-correct="false"><span>١٠ طالبات للاستنتاجي · و٢٥٪ للوصفي</span><span>🔢</span></button>
+          <button class="choice-btn math-opt-btn" data-correct="false"><span>٤ طالبات للاستنتاجي · و٧٥٪ للوصفي</span><span>🔢</span></button>
+        </div>
+        <div id="mathFeedbackBox" class="reveal-box">
+          ✅ <strong>حساب ذكي ودقيق!</strong> ٣٠ − (١٥ + ٩) = ٣٠ − ٢٤ = <strong>٦ طالبات</strong> للأسلوب الاستنتاجي. وبما أن ١٥ هي نصف الـ ٣٠ تماماً، فنسبة الأسلوب الوصفي = <strong>٥٠٪</strong>! (لاحظي أيضاً أن درسنا يضم: ٦ آداب + ٣ أساليب = ٩ مرتكزات ذهبية!).
+        </div>
+
+        <div style="margin-top:18px; text-align:left;">
+          <button class="btn-primary" data-goto-station="4">انطلقي إلى المحطة ٥: مدينة ألعاب النقد والتفكير العليا 🎮✨ ⬅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ٥: مدينة الألعاب التفاعلية ومختبرات النقد والتفكير العليا 🎮🧠
+         ====================================================================== -->
+    <section class="station-view" id="station-4">
+      <div class="host-banner">
+        <div class="host-avatar-wrap">
+          <img src="assets/host-layan.jpg" alt="ليان" class="host-avatar" />
+          <span class="host-mic-badge">🎮 ركن التحديات</span>
+        </div>
+        <div class="host-bubble">
+          <h3>حان وقت المتعة والتفكير العميق في مختبرات «التعلم عبر اللعب»!</h3>
+          <p>صُممت هذه الألعاب الخمس لتحدي عقولكنّ الناقدة: شخّصي المغالطات الحوارية، اضبطي مؤشرات الإقناع، صيدي الأساليب بالرادار، واختبري حجتكِ أمام المحلل الذكي!</p>
+        </div>
+      </div>
+
+      <!-- اللعبة ١ (في قسم الألعاب): محكمة الناقدة الحصيفة -->
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">⚖️ اللعبة ١: محكمة الناقدة الحصيفة</span>
+          <span class="sticker-tag">🧠 البند ١٠: مهارات النقد واتخاذ القرار وتصويب الخطأ</span>
+        </div>
+        <h2 class="card-heading">🕵️‍♀️ محكمة النقد الحواري: اكتشفي المغالطة وصوّبي مسار الحوار!</h2>
+        <div id="critiqueCourtBox"></div>
+      </div>
+
+      <!-- اللعبة ٢: محاكي هندسة الإقناع الحي -->
+      <div class="section-card featured-mint">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag mint">🎛️ اللعبة ٢: مختبر هندسة الإقناع التفاعلي</span>
+          <span class="sticker-tag gold">🌟 أوصلي المؤشر إلى 100% لتحصلي على وسام المهندسة!</span>
+        </div>
+        <h2 class="card-heading">🎛️ محاكي هندسة الحوار الحي — اضبطي المعادلة الأربعة لإقناع الطرف الآخر!</h2>
+        <p style="font-weight:700; color:var(--ink-700); margin-bottom:16px;">
+          تريدين محاورة أسرتكِ أو زميلاتكِ حول تنظيم مبادرة تطوعية؛ حرّكي المفاتيح الأربعة بالأسفل وراقبي كيف يتغير <strong>مؤشر قبول الفكرة ونجاح الحوار</strong> لحظياً:
+        </p>
+
+        <div class="grid-2" style="margin-bottom:18px;">
+          <div style="background:#fff; padding:14px 16px; border-radius:14px; border:1.8px solid #CBD5E1;">
+            <label for="simKnowledge" style="font-weight:900; display:block; margin-bottom:6px; color:var(--violet-700);">١. الاستعداد العلمي والدليل (العلم + الصدق والدليل):</label>
+            <select id="simKnowledge" style="width:100%; padding:10px; border-radius:10px; border:1.5px solid #94A3B8; font-family:inherit; font-weight:700;">
+              <option value="0">تخمين وكلام مرسل بلا تحضير</option>
+              <option value="1">معلومات عامة بدون أمثلة موثقة</option>
+              <option value="2">إلمام كامل بالموضوع وبالطرف المقابل مع دليل مقنع</option>
+            </select>
+          </div>
+
+          <div style="background:#fff; padding:14px 16px; border-radius:14px; border:1.8px solid #CBD5E1;">
+            <label for="simOrder" style="font-weight:900; display:block; margin-bottom:6px; color:var(--violet-700);">٢. ترتيب الأفكار (التدرج والبدء بالأهم):</label>
+            <select id="simOrder" style="width:100%; padding:10px; border-radius:10px; border:1.5px solid #94A3B8; font-family:inherit; font-weight:700;">
+              <option value="0">أبدأ بالتفاصيل الفرعية الصغيرة أولاً</option>
+              <option value="1">أتدرج بحكمة: أبدأ بالأصول والأهم ثم الفروع</option>
+            </select>
+          </div>
+
+          <div style="background:#fff; padding:14px 16px; border-radius:14px; border:1.8px solid #CBD5E1;">
+            <label for="simVoice" style="font-weight:900; display:block; margin-bottom:6px; color:var(--berry-700);">٣. مستوى الصوت وطريقة العرض (الوضوح + الأخلاق):</label>
+            <select id="simVoice" style="width:100%; padding:10px; border-radius:10px; border:1.5px solid #94A3B8; font-family:inherit; font-weight:700;">
+              <option value="2">صوت مرتفع جداً ومقاطعة للآخرين</option>
+              <option value="0">همس خافت وعبارات غامضة غير واضحة</option>
+              <option value="1">صوت معتدل وتعبير واضح مع ابتسامة وتواضع</option>
+            </select>
+          </div>
+
+          <div style="background:#fff; padding:14px 16px; border-radius:14px; border:1.8px solid #CBD5E1;">
+            <label for="simGoal" style="font-weight:900; display:block; margin-bottom:6px; color:var(--mint-700);">٤. بوصلة الهدف (الموضوعية):</label>
+            <select id="simGoal" style="width:100%; padding:10px; border-radius:10px; border:1.5px solid #94A3B8; font-family:inherit; font-weight:700;">
+              <option value="0">الانتصار لنفسي وعدم التنازل عن رأيي أبداً</option>
+              <option value="1">الوصول إلى الحقيقة والمصلحة المشتركة بإنصاف</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="background:#FFFFFF; padding:18px; border-radius:16px; border:2px solid #5EEAD4;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <span style="font-weight:900; font-size:1.08rem;">📈 مؤشر نجاح الحوار وقبول الفكرة:</span>
+            <span id="simScoreText" style="font-size:1.5rem; font-weight:900; color:var(--mint-700);">0%</span>
+          </div>
+          <div class="meter-bar-outer" style="margin-bottom:14px;">
+            <div class="meter-bar-inner" id="simMeterBar"></div>
+          </div>
+          <div id="simVerdictBox" style="background:#F8FAFC; padding:12px 14px; border-radius:12px;"></div>
+        </div>
+      </div>
+
+      <!-- اللعبة ٣ واللعبة ٤ جنباً إلى جنب أو متتاليتين -->
+      <div class="grid-2">
+        <div class="section-card featured-violet">
+          <div class="criteria-ribbon-row">
+            <span class="sticker-tag">🎯 اللعبة ٣: رادار أساليب الحوار</span>
+            <span class="sticker-tag mint">تطبيق ص ٢٤٧</span>
+          </div>
+          <h2 class="card-heading">🎯 رادار الأساليب الثلاثة</h2>
+          <div id="stylesRadarBox"></div>
+        </div>
+
+        <div class="section-card featured-gold">
+          <div class="criteria-ribbon-row">
+            <span class="sticker-tag gold">🃏 اللعبة ٤: البطاقات المروحية</span>
+            <span class="sticker-tag berry">يبني أم يفسد؟</span>
+          </div>
+          <h2 class="card-heading">⚡ تحدي فرز البطاقات الثمان</h2>
+          <div id="cardSortContainer"></div>
+        </div>
+      </div>
+
+      <!-- اللعبة ٥: المحلل الذكي AI + استراتيجية السؤال المعكوس وماذا لو؟ -->
+      <div class="section-card featured-violet">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag gold">🤖 البند ٧: نشاط الذكاء الاصطناعي التفاعلي</span>
+          <span class="sticker-tag berry">👩‍🏫 تنبيه الأمان: تشغّله المعلمة من جهازها</span>
+        </div>
+        <h2 class="card-heading">🤖 المحلل الذكي يختبر فطنتكِ — خمّني الأدب أو الأسلوب من الأدلة!</h2>
+        <div id="aiRiddleBox" style="margin-bottom:20px;"></div>
+
+        <!-- السؤال المعكوس + ماذا لو -->
+        <div class="grid-2" style="border-top:2px dashed #C4B5FD; padding-top:18px;">
+          <div style="background:#fff; padding:16px; border-radius:14px; border:2px solid #DDD6FE;">
+            <h3 style="font-size:1.05rem; font-weight:900; color:var(--violet-700); margin-bottom:6px;">🔄 استراتيجية «السؤال المعكوس» (تفكير إبداعي):</h3>
+            <p style="font-weight:700; margin-bottom:10px;">إذا كانت الإجابة هي: <strong>«الأصول ثم الفروع»</strong> — فابتكري سؤالين ذكيين تكون هذه إجابتهما!</p>
+            <button class="btn-soft" data-reveal-target="revQAns">💡 شاهدي أمثلة لأسئلة مبدعة</button>
+            <div id="revQAns" class="reveal-box">
+              ✨ س١: بمَ يبدأ المحاور الحكيم عند تطبيق مبدأ التدرج في الحوار؟<br />
+              ✨ س٢: ما الترتيب التربوي الذي يمنح النفس قبولاً للأفكار المطروحة؟
+            </div>
+          </div>
+
+          <div style="background:#fff; padding:16px; border-radius:14px; border:2px solid #FBCFE8;">
+            <h3 style="font-size:1.05rem; font-weight:900; color:var(--berry-700); margin-bottom:6px;">💭 تفكير عليا «ماذا لو؟»:</h3>
+            <p style="font-weight:700; margin-bottom:10px;">ماذا لو خلا المجتمع الرقمي تماماً من أدبَي «الصدق والدليل» و«الأمانة في نقل الأفكار»؟</p>
+            <button class="btn-soft" data-reveal-target="whatIfAns">💡 ناقشي ثم اكشفي الخلاصة</button>
+            <div id="whatIfAns" class="reveal-box">
+              ✨ لانتشرت الشائعات وسوء الفهم وضاعت الثقة وتفككت العلاقات؛ ولذلك تحمينا آداب الحوار وتبني مجتمعاً واعياً متماسكاً!
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px; text-align:left;">
+          <button class="btn-primary" data-goto-station="5">انتقلي إلى المحطة ٦: مجموعات التعلم المتمايز الأربع ⬅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ٦: سلم تقدير العمل التعاوني + مجموعات التعلم المتمايز الأربع (٨ دقائق)
+         ====================================================================== -->
+    <section class="station-view" id="station-5">
+
+      <!-- سلم التقدير Rubric قبل المجموعات (ثابت إلزامي من تصحيحات المعلمة!) -->
+      <div class="section-card featured-mint">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag mint">📏 البند ١١ و١٦: سلم تقدير العمل التعاوني (Rubric)</span>
+          <span class="sticker-tag gold">⏱️ اضبطي مؤقت ٥ دقائق من الأعلى 🔔</span>
+        </div>
+        <h2 class="card-heading">📏 معايير تميّز مجموعتكنّ التعاونية قبل الانطلاق</h2>
+        <div class="grid-4" style="text-align:center;">
+          <div style="background:#ECFDF5; border:2px solid #10B981; border-radius:14px; padding:12px;">
+            <div style="font-weight:900; color:#065F46;">🌟 مستوى ٤ (متألقة)</div>
+            <p style="font-size:0.88rem; font-weight:700;">مشاركة جميع العضوات، التزام تام بدور كل طالبة وبالوقت، وإجابة متقنة.</p>
+          </div>
+          <div style="background:#F0FDFA; border:2px solid #5EEAD4; border-radius:14px; padding:12px;">
+            <div style="font-weight:900; color:#0F766E;">✨ مستوى ٣ (متقنة)</div>
+            <p style="font-size:0.88rem; font-weight:700;">تعاون معظم العضوات، إجابة صحيحة مع التزام جيد بالوقت والهدوء.</p>
+          </div>
+          <div style="background:#FFFBEB; border:2px solid #FCD34D; border-radius:14px; padding:12px;">
+            <div style="font-weight:900; color:#B45309;">🌱 مستوى ٢ (نامية)</div>
+            <p style="font-size:0.88rem; font-weight:700;">مشاركة بعض العضوات وتحتاج المجموعة لتذكير بتوزيع الأدوار أو الوقت.</p>
+          </div>
+          <div style="background:#FFF1F2; border:2px solid #FDA4AF; border-radius:14px; padding:12px;">
+            <div style="font-weight:900; color:#9F1239;">🤝 مستوى ١ (بحاجة لدعم)</div>
+            <p style="font-size:0.88rem; font-weight:700;">عمل فردي دون حوار تعاوني أو عدم إتمام المهمة في الوقت المحدد.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- المجموعات الأربع حسب أنماط التعلم (بأسماء الأنشطة فقط أمام الطالبات، ومهمة واحدة واضحة وبسيطة لكل نمط!) -->
+      <div class="section-card featured-violet">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag">🎨 البند ٦: استراتيجيات تراعي الفروق الفردية وأنماط التعلم</span>
+          <a href="أوراق_عمل_آداب_الحوار_للطباعة.html" target="_blank" class="sticker-tag berry" style="text-decoration:none;">🖨️ فتح أوراق العمل الأربع للطباعة</a>
+        </div>
+        <h2 class="card-heading">🎙️ ورش إنتاج «بصمة حوار» الأربع (مهمة واحدة مركّزة لكل فريق — ٥ دقائق)</h2>
+
+        <div class="grid-2">
+          <!-- المجموعة ١: سمعي -->
+          <div style="background:#FFFFFF; border:2.5px solid #F472B6; border-radius:18px; padding:18px;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-weight:900; font-size:1.12rem; color:var(--berry-700);">🎧 ١. استوديو المذيعات (الحوار السمعي)</span>
+              <span class="sticker-tag berry">سمعي</span>
+            </div>
+            <p style="font-weight:700; font-size:0.95rem; margin-bottom:10px;">
+              <strong>المهمة الواحدة:</strong> تقرأ المذيعة حواراً من ٤ أسطر بين «سلمى وهند»، ثم تجيب المجموعة عن ٣ أسئلة سريعة:<br />
+              <em>سلمى: «لماذا تأخر مشروعنا يا هند؟ أرى أن نبدأ بتحديد هدفنا الرئيس أولاً.» — هند (تنصت بابتسامة): «فكرة واضحة يا سلمى، ومعي إحصائية من الكتاب تدعم مقترحكِ!»</em>
+            </p>
+            <button class="btn-soft" data-reveal-target="diffAns1">✅ مفتاح تقويم المجموعة</button>
+            <div id="diffAns1" class="reveal-box">
+              ١) طبّقت سلمى: <strong>الأسلوب الاستفهامي + التدرج (البدء بالأصل)</strong>.<br />
+              ٢) طبّقت هند: <strong>حسن الاستماع + الابتسامة + الصدق والدليل</strong>.<br />
+              ٣) نتيجة الحوار: <strong>قبول الفكرة ونجاح المشروع</strong>!
+            </div>
+          </div>
+
+          <!-- المجموعة ٢: بصري (مع جمل مساعدة للدعم) -->
+          <div style="background:#FFFFFF; border:2.5px solid #34D399; border-radius:18px; padding:18px;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-weight:900; font-size:1.12rem; color:#065F46;">🎨 ٢. عدسة المصممات (التصنيف البصري)</span>
+              <span class="sticker-tag mint">بصري + جمل مساعدة</span>
+            </div>
+            <p style="font-weight:700; font-size:0.95rem; margin-bottom:8px;">
+              <strong>المهمة الواحدة:</strong> صنّفن البطاقات المصوّرة الست في العمودين المناسبين:<br />
+              <span style="font-size:0.88rem; color:var(--mint-700);">💡 جملة مساعدة: أساليب الحوار في الكتاب ثلاثة (وصفي، استنتاجي، استفهامي)، وما سواها من آداب وأخلاق الحوار!</span>
+            </p>
+            <p style="font-size:0.9rem; font-weight:700; background:#F0FDFA; padding:8px 12px; border-radius:10px; margin-bottom:10px;">
+              البطاقات: [سرد القصص وضرب الأمثال] · [اعتدال الصوت] · [طرح الأسئلة] · [التواضع قولاً وعملاً] · [ترك الاستنتاج للطرف الآخر] · [الصدق والدليل].
+            </p>
+            <button class="btn-soft" data-reveal-target="diffAns2">✅ مفتاح تقويم المجموعة</button>
+            <div id="diffAns2" class="reveal-box">
+              📌 <strong>عمود آداب وأخلاق الحوار:</strong> اعتدال الصوت · التواضع قولاً وعملاً · الصدق والدليل.<br />
+              📌 <strong>عمود أساليب الحوار:</strong> سرد القصص وضرب الأمثال (وصفي) · طرح الأسئلة (استفهامي) · ترك الاستنتاج للطرف الآخر (استنتاجي).
+            </div>
+          </div>
+
+          <!-- المجموعة ٣: كتابي -->
+          <div style="background:#FFFFFF; border:2.5px solid #A78BFA; border-radius:18px; padding:18px;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-weight:900; font-size:1.12rem; color:var(--violet-700);">✍️ ٣. منبر الكاتبات (التصميم الكتابي)</span>
+              <span class="sticker-tag">كتابي / لغوي</span>
+            </div>
+            <p style="font-weight:700; font-size:0.95rem; margin-bottom:10px;">
+              <strong>المهمة الواحدة:</strong> اكتبي لافتة مدرسية أنيقة من ٣ أسطر بعنوان <strong>«حواري يعكس رقيّي»</strong> تتضمن أدبين من آداب الحوار وتوظّف أحد أساليب الحوار الثلاثة!
+            </p>
+            <button class="btn-soft" data-reveal-target="diffAns3">✅ نموذج إثرائي للإلهام</button>
+            <div id="diffAns3" class="reveal-box">
+              🌟 «هل تعلمين أن الكلمة الهادئة والدليل الصادق يفتحان أبواب القلوب؟ (أسلوب استفهامي) — بالتواضع وحسن الاستماع نرتقي بحوارنا ونصل معاً إلى الحقيقة!»
+            </div>
+          </div>
+
+          <!-- المجموعة ٤: حركي / لعب أدوار -->
+          <div style="background:#FFFFFF; border:2.5px solid #F59E0B; border-radius:18px; padding:18px;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-weight:900; font-size:1.12rem; color:#B45309;">🎭 ٤. مسرح المحاوِرات (تمثيل ولعب أدوار)</span>
+              <span class="sticker-tag gold">حركي / تمثيلي</span>
+            </div>
+            <p style="font-weight:700; font-size:0.95rem; margin-bottom:10px;">
+              <strong>المهمة الواحدة:</strong> مثّلن في دقيقة واحدة مشهداً من لقطتين أمام الصف: اللقطة (أ) طالبتان تتحاوران بصوت مرتفع وحكم مسبق (١٥ ثانية)، واللقطة (ب) إعادة المشهد نفسه بالتواضع والدليل واعتدال الصوت!
+            </p>
+            <button class="btn-soft" data-reveal-target="diffAns4">✅ معيار التميز الأدائي</button>
+            <div id="diffAns4" class="reveal-box">
+              👏 إبراز الفرق بوضوح في نبرة الصوت، والابتسامة، وعدم المقاطعة، واستخدام عبارة تدل على الموضوعية وقبول الدليل!
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px; text-align:left;">
+          <button class="btn-primary" data-goto-station="6">انتقلي إلى المحطة ٧ الأخيرة: حل تقويم الكتاب ومسابقة المايك الذهبي 🏆 ⬅</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         المحطة ٧: تقويم الكتاب ص ٢٤٨ كاملاً + مسابقة المايك الذهبي الختامية + الغلق وتذكرة الخروج والشهادة (٨ دقائق)
+         ====================================================================== -->
+    <section class="station-view" id="station-6">
+
+      <!-- أولاً: حل تقويم الكتاب المدرسي ص ٢٤٨ كاملاً حرفياً وتفاعلياً -->
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">📝 تقويم الدرس الرابع والثلاثين — كتاب الطالبة ص ٢٤٨ كاملاً</span>
+          <span class="sticker-tag">انقري بعد المحاولة للتحقق الفوري</span>
+        </div>
+        <h2 class="card-heading">📖 حل تقويم الدرس الرابع والثلاثين (ص ٢٤٨)</h2>
+
+        <!-- السؤال الأول ص ٢٤٨ -->
+        <div style="background:#FFFFFF; border:2px solid #FBCFE8; border-radius:16px; padding:18px; margin-bottom:18px;">
+          <h3 style="font-size:1.1rem; font-weight:900; color:var(--berry-700); margin-bottom:10px;">١- ما أبرز آداب الحوار؟</h3>
+          <div class="grid-2" style="margin-bottom:12px;">
+            <input type="text" placeholder="١- اكتبي الأدب الأول هنا..." style="padding:10px 14px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit; font-weight:700;" />
+            <input type="text" placeholder="٢- اكتبي الأدب الثاني هنا..." style="padding:10px 14px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit; font-weight:700;" />
+            <input type="text" placeholder="٣- اكتبي الأدب الثالث هنا..." style="padding:10px 14px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit; font-weight:700;" />
+            <input type="text" placeholder="٤- اكتبي الأدب الرابع هنا..." style="padding:10px 14px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit; font-weight:700;" />
+          </div>
+          <button class="btn-soft" data-reveal-target="bookQ1Ans">✅ اكشفي الإجابة النموذجية من الكتاب (ص ٢٤٦–٢٤٧)</button>
+          <div id="bookQ1Ans" class="reveal-box">
+            <strong>أبرز آداب الحوار (يكتفي بذكر أربعة منها):</strong><br />
+            ١- العِلْم (بقضية الحوار وبالشخص المقابل). · ٢- التدرج والبدء بالأهم. · ٣- الصدق والدليل. · ٤- الموضوعية. · (ومنها أيضاً: ٥- الوضوح، ٦- التزام أخلاق الحوار).
+          </div>
+        </div>
+
+        <!-- السؤال الثاني ص ٢٤٨ (صح وخطأ للفقرات أ، ب، ج، د، هـ نصاً!) -->
+        <div style="background:#FFFFFF; border:2px solid #DDD6FE; border-radius:16px; padding:18px; margin-bottom:18px;">
+          <h3 style="font-size:1.1rem; font-weight:900; color:var(--violet-700); margin-bottom:12px;">٢- يضع الطلبة علامة (✓) للعبارة الصحيحة، وعلامة (✗) للعبارة غير الصحيحة:</h3>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div class="tf-row" data-ans="true" style="background:#F8FAFC; padding:12px 16px; border-radius:12px; border:1.5px solid #E2E8F0;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <span style="font-weight:800;">أ- من أخلاقيات الحوار احترام الطرف الآخر.</span>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn-soft tf-book-btn" data-pick="true" style="min-width:74px;">✓ صح</button>
+                  <button class="btn-soft tf-book-btn" data-pick="false" style="min-width:74px;">✗ خطأ</button>
+                </div>
+              </div>
+              <div class="tf-feedback" style="display:none; margin-top:8px; color:#065F46; font-weight:800;">✅ إجابة صحيحة (✓)! الاحترام المتبادل أساس نجاح الحوار وأخلاقه.</div>
+            </div>
+
+            <div class="tf-row" data-ans="false" style="background:#F8FAFC; padding:12px 16px; border-radius:12px; border:1.5px solid #E2E8F0;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <span style="font-weight:800;">ب- من آداب الحوار إصدار حكم مسبق قبل الحوار.</span>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn-soft tf-book-btn" data-pick="true" style="min-width:74px;">✓ صح</button>
+                  <button class="btn-soft tf-book-btn" data-pick="false" style="min-width:74px;">✗ خطأ</button>
+                </div>
+              </div>
+              <div class="tf-feedback" style="display:none; margin-top:8px; color:#065F46; font-weight:800;">✅ أحسنتِ، العبارة غير صحيحة (✗)! إصدار حكم مسبق ينافي الموضوعية وحسن الاستماع.</div>
+            </div>
+
+            <div class="tf-row" data-ans="false" style="background:#F8FAFC; padding:12px 16px; border-radius:12px; border:1.5px solid #E2E8F0;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <span style="font-weight:800;">ج- رفع الصوت في أثناء الحوار يقنع الآخرين.</span>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn-soft tf-book-btn" data-pick="true" style="min-width:74px;">✓ صح</button>
+                  <button class="btn-soft tf-book-btn" data-pick="false" style="min-width:74px;">✗ خطأ</button>
+                </div>
+              </div>
+              <div class="tf-feedback" style="display:none; margin-top:8px; color:#065F46; font-weight:800;">✅ أحسنتِ، العبارة غير صحيحة (✗)! اعتدال الصوت والدليل المقنع هما ما يقنع الآخرين لا رفع الصوت.</div>
+            </div>
+
+            <div class="tf-row" data-ans="false" style="background:#F8FAFC; padding:12px 16px; border-radius:12px; border:1.5px solid #E2E8F0;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <span style="font-weight:800;">د- الإقناع بالدليل غير مهم في الحوار.</span>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn-soft tf-book-btn" data-pick="true" style="min-width:74px;">✓ صح</button>
+                  <button class="btn-soft tf-book-btn" data-pick="false" style="min-width:74px;">✗ خطأ</button>
+                </div>
+              </div>
+              <div class="tf-feedback" style="display:none; margin-top:8px; color:#065F46; font-weight:800;">✅ ممتاز، العبارة غير صحيحة (✗)! الصدق والدليل والبرهان المقنع من أهم ركائز المحاور الناجح.</div>
+            </div>
+
+            <div class="tf-row" data-ans="true" style="background:#F8FAFC; padding:12px 16px; border-radius:12px; border:1.5px solid #E2E8F0;">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <span style="font-weight:800;">هـ- الابتسامة تساعد على قبول الرأي في الحوار.</span>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn-soft tf-book-btn" data-pick="true" style="min-width:74px;">✓ صح</button>
+                  <button class="btn-soft tf-book-btn" data-pick="false" style="min-width:74px;">✗ خطأ</button>
+                </div>
+              </div>
+              <div class="tf-feedback" style="display:none; margin-top:8px; color:#065F46; font-weight:800;">✅ إجابة صحيحة (✓)! الابتسامة وبشاشة الوجه تفتح القلوب وتعين على تقبّل الرأي.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- السؤال الثالث ص ٢٤٨ -->
+        <div style="background:#FFFFFF; border:2px solid #99F6E4; border-radius:16px; padding:18px;">
+          <h3 style="font-size:1.1rem; font-weight:900; color:var(--mint-700); margin-bottom:8px;">٣- كيف يكون التواضع بالقول والفعل مفيداً للحوار في رأيكِ؟</h3>
+          <p style="font-size:0.88rem; color:var(--ink-500); font-weight:700; margin-bottom:8px;">💡 كلمات مساعدة للتعبير: (يكسب الاحترام · يبعث على المودة · يكسر العناد · يهيئ النفس لقبول الحق · اعتدال الصوت وحسن الإنصات).</p>
+          <textarea rows="2" placeholder="اكتبي رأيكِ الجميل هنا يا محاوِرة المستقبل..." style="width:100%; padding:10px 14px; border:1.5px solid #CBD5E1; border-radius:12px; font-family:inherit; font-weight:700; margin-bottom:10px;"></textarea>
+          <button class="btn-soft" data-reveal-target="bookQ3Ans">✅ اكشفي الإجابة النموذجية الاسترشادية</button>
+          <div id="bookQ3Ans" class="reveal-box">
+            ✅ <strong>التواضع بالقول</strong> (بانتقاء الكلمات المهذبة، وخفض الصوت، وعدم التعالي) و<strong>بالفعل</strong> (بالابتسامة، وحسن الاستماع، وقبول الحق عند ظهور الدليل) يكسر حواجز العناد، ويكسب محبة الطرف الآخر واحترامه، فيجعله مهيأً لتقبّل الأفكار والوصول إلى الحقيقة بودّ وصفاء.
+          </div>
+        </div>
+      </div>
+
+      <!-- ثانياً: مسابقة التقويم الختامي الكبرى (تحدي المايك الذهبي — ٥ أسئلة على الأهداف الموحدة) -->
+      <div class="section-card featured-gold">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag gold">🏆 البند ١٥: التقويم الختامي المباشر (يقيس الأهداف نفسها بالضبط)</span>
+          <span class="sticker-tag berry">٥ جولات لربح المايك الذهبي والشهادة</span>
+        </div>
+        <h2 class="card-heading">🏆 مسابقة «المايك الذهبي» الختامية</h2>
+        <div id="finalQuizContainer"></div>
+      </div>
+
+      <!-- ثالثاً: إكمال KWL (ماذا تعلمت) + شريحة الغلق المدمجة (اسألي زميلتكِ، فصلكِ، معلمتكِ) -->
+      <div class="grid-2">
+        <div class="section-card featured-violet">
+          <div class="criteria-ribbon-row">
+            <span class="sticker-tag">📊 إتمام جدول التعلم الذاتي KWL</span>
+          </div>
+          <h2 class="card-heading">🌟 ماذا تعلّمتُ اليوم؟ (L)</h2>
+          <div style="display:flex; gap:8px; margin-bottom:10px;">
+            <input id="kwlLearnedInput" type="text" placeholder="اكتبي أهم فكرة تعلمتِها اليوم..." style="flex:1; padding:10px 12px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit;" />
+            <button id="kwlLearnedBtn" data-input="kwlLearnedInput" data-list="kwlLearnedList" class="btn-soft">تسجيل +</button>
+          </div>
+          <ul id="kwlLearnedList" style="list-style:none;">
+            <li style="background:#fff; padding:8px 12px; border-radius:10px; border:1px solid #DDD6FE; font-weight:700;">✨ تعلّمتُ آداب الحوار الستة وأساليبه الثلاثة وأن الهدف هو الحقيقة لا الانتصار للنفس.</li>
+          </ul>
+        </div>
+
+        <!-- شريحة الغلق المدمجة الواحدة (القاعدة الذهبية في المنهجية!) -->
+        <div class="section-card featured-mint">
+          <div class="criteria-ribbon-row">
+            <span class="sticker-tag mint">🎤 منبر الغلق التشاركي المدمج</span>
+          </div>
+          <h2 class="card-heading">💬 جولة المايك السريعة (٣ في ١):</h2>
+          <div style="display:flex; flex-direction:column; gap:8px; font-weight:700;">
+            <div style="background:#fff; padding:10px 14px; border-radius:12px; border:1.5px solid #99F6E4;">👭 <strong>اسألي زميلتكِ:</strong> أي أسلوب من أساليب الحوار الثلاثة ستستخدمينه اليوم مع أسرتكِ؟</div>
+            <div style="background:#fff; padding:10px 14px; border-radius:12px; border:1.5px solid #C4B5FD;">🏫 <strong>اسألي فصلكِ:</strong> ما الخلق الحواري الذي نتعاهد ألا يغيب عن فصلنا أبداً؟</div>
+            <div style="background:#fff; padding:10px 14px; border-radius:12px; border:1.5px solid #FBCFE8;">👩‍🏫 <strong>اسألي معلمتكِ:</strong> هل لديكِ استفسار أو موقف حياتي تودّين استشارة معلمتكِ فيه؟</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- رابعاً: تذكرة الخروج التفاعلية (بسؤال صريح وجمل مساعدة وتعليق مكتوب من المعلمة!) -->
+      <div class="section-card featured-berry">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag berry">🎟️ البند ١٥ و١٧: بطاقة الخروج + التغذية الراجعة المكتوبة</span>
+        </div>
+        <h2 class="card-heading">🎟️ تذكرة عبور استوديو «بصمة حوار» (بطاقة الخروج)</h2>
+        <p style="font-weight:800; color:var(--berry-900); margin-bottom:8px;">
+          ❓ <strong>السؤال الختامي الصريح:</strong> اذكري أدبين من آداب الحوار وأسلوباً واحداً من أساليبه ستطبّقينه في نقاشكِ القادم، ولماذا؟
+        </p>
+        <p style="font-size:0.88rem; color:var(--ink-500); font-weight:700; margin-bottom:10px;">
+          💡 جملة مساعدة: <em>«سأحرص في حواري على ............ و............، وسأستخدم الأسلوب الـ............ لأنه يساعد على ............»</em>
+          <br />📌 <strong>ملاحظة للمبدعات:</strong> تُجمع بطاقات الخروج الورقية أيضاً في نهاية الحصة لتكتب لكنّ المعلمة تعليقاً تشجيعياً شخصياً وتعيدها في الحصة القادمة!
+        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <input id="exitTicketInput" type="text" placeholder="اكتبي بصمتكِ الختامية هنا..." style="flex:1; min-width:260px; padding:12px 16px; border:2px solid #F472B6; border-radius:12px; font-family:inherit; font-weight:700;" />
+          <button id="submitExitTicketBtn" class="btn-primary">تسليم تذكرة الخروج ✨</button>
+        </div>
+        <div id="exitTicketSavedMsg" class="reveal-box">
+          💖 سُجّلت بصمتكِ الحوارية بنجاح! فخورة برقيّ فكركِ وأدبكِ يا سفيرة الحوار!
+        </div>
+      </div>
+
+      <!-- خامساً: الواجب المتمايز (٣ مستويات) + المهمة الأدائية + السؤال المعلّق الختامي -->
+      <div class="section-card">
+        <div class="criteria-ribbon-row">
+          <span class="sticker-tag">🏠 البند ٦ و٨: الواجب المنزلي المتمايز + المهمة الأدائية الحياتية</span>
+        </div>
+        <h2 class="card-heading">🏡 اختاري مساركِ في الواجب المتمايز + المهمة الأدائية</h2>
+        <div class="grid-3" style="margin-bottom:16px;">
+          <div style="background:#ECFDF5; border:2px solid #6EE7B7; border-radius:16px; padding:16px;">
+            <div style="font-weight:900; color:#065F46; margin-bottom:6px;">🟢 المسار الأول (تطبيقي أسري):</div>
+            <p style="font-size:0.93rem; font-weight:700;">أديري حواراً قصيراً على مائدة الأسرة باستخدام «الأسلوب الاستفهامي» حول وجهة نزهة نهاية الأسبوع، ودوّني ٣ آداب التزمتنّ بها.</p>
+          </div>
+          <div style="background:#FFFBEB; border:2px solid #FCD34D; border-radius:16px; padding:16px;">
+            <div style="font-weight:900; color:#92400E; margin-bottom:6px;">🟡 المسار الثاني (بحث رقمي موثوق):</div>
+            <p style="font-size:0.93rem; font-weight:700;">زوري الموقع الرسمي لـ «مركز الملك عبدالعزيز للتواصل الحضاري» واكتبي في ٤ أسطر مبادرة واحدة تعزز التسامح والحوار بين الشباب.</p>
+          </div>
+          <div style="background:#FDF2F8; border:2px solid #F9A8D4; border-radius:16px; padding:16px;">
+            <div style="font-weight:900; color:var(--berry-700); margin-bottom:6px;">🔴 المسار الثالث (إثرائي إبداعي):</div>
+            <p style="font-size:0.93rem; font-weight:700;">اكتبي حلقة بودكاست مكتوبة من ٢٠٠ كلمة توظّفين فيها الأساليب الثلاثة كلها (الوصفي والاستنتاجي والاستفهامي) لإقناع جيلكِ بآداب الحوار الرقمي.</p>
+          </div>
+        </div>
+
+        <div style="background:linear-gradient(90deg,#F5F3FF,#FDF2F8); border:2px solid #C4B5FD; border-radius:16px; padding:16px;">
+          <strong style="color:var(--violet-700); font-size:1.05rem;">🌟 المهمة الأدائية («أنا سفيرة التواصل الحضاري»):</strong>
+          <p style="font-weight:700; margin-top:4px;">تصميم مطوية رقمية أو إنفوجرافيك بعنوان «دستور المحاوِرة السعودية الواعية» يلخّص آداب الحوار الستة وأساليبه الثلاثة مع آية قرآنية أو موقف نبوي شريف. (معايير التقييم: الدقة العلمية ٤٠٪ · الإبداع والوضوح ٣٠٪ · الربط بالحياة ٣٠٪).</p>
+        </div>
+      </div>
+
+      <!-- سادساً: شهادة التميز الذهبية القابلة للطباعة + كفارة المجلس -->
+      <div id="goldenCertificateSection" class="section-card" style="display:block;">
+        <div class="certificate-frame">
+          <div style="font-size:2.8rem;">👑🎙️🏅</div>
+          <div style="font-weight:900; color:#B45309; font-size:1rem; letter-spacing:0.5px;">شهادة تميّز وتألّق من استوديو «بصمة حوار»</div>
+          <h2 style="font-size:1.95rem; font-weight:900; color:var(--berry-700); margin:10px 0;">وسام «سفيرة الحوار الحضاري المبدعة»</h2>
+          <p style="font-size:1.1rem; font-weight:700; color:var(--ink-700);">تُمنح هذه الشهادة بكل فخر واعتزاز إلى المحاوِرة المتألقة / الفصل المبدع:</p>
+          <div id="certStudentName" class="dynamic-student-name" style="font-size:1.75rem; font-weight:900; color:var(--violet-700); margin:12px auto; padding:8px 28px; border-bottom:3px dashed #F59E0B; display:inline-block;">
+            نجمات أول متوسط المبدعات
+          </div>
+          <p style="font-size:1rem; font-weight:700; color:var(--ink-700); max-width:680px; margin:0 auto 18px;">
+            لإتقانها آداب الحوار الستة وأساليبه الثلاثة، وتميّزها في مهارات التفكير الناقد وحسن الاستماع والموضوعية في مادة الدراسات الاجتماعية (الصف الأول المتوسط).
+          </p>
+          <button id="printCertificateBtn" class="btn-primary no-print">🖨️ طباعة شهادة التميز</button>
+        </div>
+
+        <div style="margin-top:20px; text-align:center; background:#F8FAFC; padding:16px; border-radius:16px; border:1.5px solid #E2E8F0; font-weight:800; color:var(--ink-700);">
+          🤍 <strong>ختام الحصة وكفارة المجلس:</strong> «سبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت، أستغفرك وأتوب إليك» — دمتنّ صاحبات بصمة راقية في كل حوار!
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       النوافذ المنبثقة الذكية (الأعواد العشوائية، المؤقت، الخريطة، الأوسمة، الكتاب، حقيبة المعلمة)
+       ======================================================================== -->
+
+  <!-- ١. نافذة الأعواد المثلجة العشوائية (فرص متكافئة — البند 3) -->
+  <div class="studio-modal-backdrop" id="randomPickerModal">
+    <div class="studio-modal" style="max-width:560px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h3 style="font-size:1.3rem; font-weight:900; color:var(--berry-700);">🥢 قرعة أعواد المايك العشوائية (فرص متكافئة)</h3>
+        <button class="icon-circle-btn" data-close-modal="1">✕</button>
+      </div>
+      <div id="pickedStudentDisplay" style="background:linear-gradient(135deg,#FDF2F8,#F5F3FF); border:2.5px dashed #EC4899; border-radius:18px; padding:26px; text-align:center; font-size:1.45rem; font-weight:900; margin-bottom:16px;">
+        اضغطي الزر لاختيار محاوِرة عشوائياً! 🎙️
+      </div>
+      <div style="text-align:center; margin-bottom:18px;">
+        <button id="pickRandomStudentBtn" class="btn-primary">🎲 اسحبي عود المايك الآن!</button>
+      </div>
+      <details style="background:#F8FAFC; padding:12px; border-radius:12px; border:1px solid #E2E8F0;">
+        <summary style="font-weight:800; cursor:pointer;">✏️ تعديل قائمة أسماء طالبات الفصل (تُحفظ تلقائياً)</summary>
+        <textarea id="studentNamesTextarea" rows="3" style="width:100%; margin-top:10px; padding:10px; border-radius:10px; border:1px solid #CBD5E1; font-family:inherit;"></textarea>
+        <button id="saveStudentNamesBtn" class="btn-soft" style="margin-top:8px;">💾 حفظ الأسماء</button>
+      </details>
+    </div>
+  </div>
+
+  <!-- ٢. نافذة المؤقت الصوتي بالجرس (إدارة الوقت — البند 2) -->
+  <div class="studio-modal-backdrop" id="timerModal">
+    <div class="studio-modal" style="max-width:480px; text-align:center;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <h3 style="font-size:1.3rem; font-weight:900; color:var(--violet-700);">⏱️ مؤقت أنشطة الاستوديو (بجرس صوتي)</h3>
+        <button class="icon-circle-btn" data-close-modal="1">✕</button>
+      </div>
+      <div id="studioTimerDisplay" style="font-size:3.8rem; font-weight:900; color:var(--berry-700); background:#FDF2F8; border-radius:22px; padding:18px; border:3px solid #F9A8D4; margin-bottom:16px; font-variant-numeric:tabular-nums;">
+        02:00
+      </div>
+      <div style="display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-bottom:16px;">
+        <button class="btn-soft preset-timer-btn" data-sec="60">١ دقيقة</button>
+        <button class="btn-soft preset-timer-btn" data-sec="120">٢ دقيقتان (قراءة صامتة)</button>
+        <button class="btn-soft preset-timer-btn" data-sec="300">٥ دقائق (المجموعات)</button>
+      </div>
+      <div style="display:flex; justify-content:center; gap:12px;">
+        <button id="startTimerBtn" class="btn-mint">▶ ابدئي العد</button>
+        <button id="pauseTimerBtn" class="btn-soft">⏸ إيقاف مؤقت</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ٣. نافذة خريطة المفاهيم البصرية الكاملة للدرس -->
+  <div class="studio-modal-backdrop" id="conceptMapModal">
+    <div class="studio-modal">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <h3 style="font-size:1.35rem; font-weight:900; color:var(--mint-700);">🗺️ الخريطة الذهنية الشاملة لدرس «آداب الحوار» (ص ٢٤٦–٢٤٧)</h3>
+        <button class="icon-circle-btn" data-close-modal="1">✕</button>
+      </div>
+      <div style="background:linear-gradient(135deg,#FDF2F8,#F5F3FF,#F0FDFA); padding:20px; border-radius:20px; border:2px solid #C4B5FD;">
+        <div style="text-align:center; margin-bottom:18px;">
+          <span style="display:inline-block; background:linear-gradient(135deg,var(--berry-600),var(--violet-700)); color:#fff; padding:10px 28px; border-radius:999px; font-size:1.25rem; font-weight:900;">🎙️ الدرس الرابع والثلاثون: آداب الحوار</span>
+        </div>
+        <div class="grid-2">
+          <div style="background:#fff; padding:16px; border-radius:16px; border:2px solid #F472B6;">
+            <h4 style="font-weight:900; color:var(--berry-700); margin-bottom:10px; font-size:1.1rem;">🌸 أولاً: أبرز آداب الحوار (٦ آداب)</h4>
+            <ul style="padding-right:18px; font-weight:700; line-height:1.9;">
+              <li><strong>١- العِلْم:</strong> (العلم بقضية الحوار + العلم بالشخص المقابل ومكانته العلمية).</li>
+              <li><strong>٢- التدرج والبدء بالأهم:</strong> البدء بالأصول ثم الفروع.</li>
+              <li><strong>٣- الصدق والدليل:</strong> الأدلة والبراهين المقنعة.</li>
+              <li><strong>٤- الموضوعية:</strong> الحقيقة هي الهدف لا الانتصار للنفس.</li>
+              <li><strong>٥- الوضوح:</strong> حُسن التعبير وجودة العرض.</li>
+              <li><strong>٦- التزام أخلاق الحوار:</strong> (التواضع قولاً وعملاً · حسن الاستماع · الأمانة في نقل الأفكار · اعتدال الصوت · البعد عن التعصب للرأي).</li>
+            </ul>
+          </div>
+          <div style="background:#fff; padding:16px; border-radius:16px; border:2px solid #2DD4BF;">
+            <h4 style="font-weight:900; color:var(--mint-700); margin-bottom:10px; font-size:1.1rem;">🎯 ثانياً: من أساليب الحوار (٣ أساليب)</h4>
+            <ul style="padding-right:18px; font-weight:700; line-height:1.95;">
+              <li><strong>١- الأسلوب الوصفي:</strong> يقوم على سرد القصص، وضرب الأمثال.</li>
+              <li><strong>٢- الأسلوب الاستنتاجي:</strong> يقوم على عرض القضية لإثارة الانتباه، وترك الاستنتاج للطرف الآخر.</li>
+              <li><strong>٣- الأسلوب الاستفهامي:</strong> يقوم على طرح الأسئلة.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ٤. نافذة حقيبة الأوسمة الستة -->
+  <div class="studio-modal-backdrop" id="badgesModal">
+    <div class="studio-modal" style="max-width:680px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <h3 style="font-size:1.3rem; font-weight:900; color:var(--violet-700);">🏅 خزانة أوسمة «بصمة حوار»</h3>
+        <button class="icon-circle-btn" data-close-modal="1">✕</button>
+      </div>
+      <div class="grid-3" style="text-align:center;">
+        <div id="badge-hook" style="padding:16px; border-radius:16px; border:2px solid #E2E8F0; opacity:0.45; filter:grayscale(1);">
+          <div style="font-size:2.2rem;">🎙️</div>
+          <div style="font-weight:900;">مُنقذة البث المباشر</div>
+          <div style="font-size:0.8rem; color:var(--ink-500);">حل الموجات الأربع في الهوك</div>
+        </div>
+        <div id="badge-critic" style="padding:16px; border-radius:16px; border:2px solid #E2E8F0; opacity:0.45; filter:grayscale(1);">
+          <div style="font-size:2.2rem;">⚖️</div>
+          <div style="font-weight:900;">قاضية النقد الحواري</div>
+          <div style="font-size:0.8rem; color:var(--ink-500);">إتمام محكمة الناقدة الحصيفة</div>
+        </div>
+        <div id="badge-engineer" style="padding:16px; border-radius:16px; border:2px solid #E2E8F0; opacity:0.45; filter:grayscale(1);">
+          <div style="font-size:2.2rem;">🎛️</div>
+          <div style="font-weight:900;">مهندسة الحوار المقنع</div>
+          <div style="font-size:0.8rem; color:var(--ink-500);">ضبط مؤشر الإقناع على 100%</div>
+        </div>
+        <div id="badge-styles" style="padding:16px; border-radius:16px; border:2px solid #E2E8F0; opacity:0.45; filter:grayscale(1);">
+          <div style="font-size:2.2rem;">🎯</div>
+          <div style="font-weight:900;">خبيرة أساليب الحوار</div>
+          <div style="font-size:0.8rem; color:var(--ink-500);">إتقان رادار الأساليب الثلاثة</div>
+        </div>
+        <div id="badge-morals" style="padding:16px; border-radius:16px; border:2px solid #E2E8F0; opacity:0.45; filter:grayscale(1);">
+          <div style="font-size:2.2rem;">💚</div>
+          <div style="font-weight:900;">سفيرة أخلاق الحوار</div>
+          <div style="font-size:0.8rem; color:var(--ink-500);">فرز جميع البطاقات الثمان</div>
+        </div>
+        <div id="badge-golden-mic" style="padding:16px; border-radius:16px; border:2px solid #E2E8F0; opacity:0.45; filter:grayscale(1);">
+          <div style="font-size:2.2rem;">🏆</div>
+          <div style="font-weight:900;">حاملة المايك الذهبي</div>
+          <div style="font-size:0.8rem; color:var(--ink-500);">اجتياز التقويم الختامي</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ٥. نافذة تكبير صفحات الكتاب المدرسي -->
+  <div class="studio-modal-backdrop" id="bookZoomModal">
+    <div class="studio-modal" style="max-width:780px; text-align:center;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <h3 style="font-weight:900; color:var(--berry-700);">📖 عرض صفحة الكتاب بوضوح عالٍ</h3>
+        <button class="icon-circle-btn" data-close-modal="1">✕</button>
+      </div>
+      <img id="zoomedBookImg" src="" alt="صفحة الكتاب مكبرة" style="max-width:100%; height:auto; border-radius:14px; border:2px solid #E2E8F0;" />
+    </div>
+  </div>
+
+  <!-- ٦. نافذة حقيبة المعلمة الشاملة (نصوص منصة مدرستي بالنسخ الفوري + خطة السير + مراجعة البنود الـ17) -->
+  <div class="studio-modal-backdrop" id="teacherGuideModal">
+    <div class="studio-modal">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <h3 style="font-size:1.35rem; font-weight:900; color:var(--berry-700);">👩‍🏫 حقيبة المعلمة الذكية (منهجية خيال — المستوى ٤)</h3>
+        <button class="icon-circle-btn" data-close-modal="1">✕</button>
+      </div>
+
+      <!-- نصوص منصة مدرستي الجاهزة للنسخ -->
+      <div style="background:#FDF2F8; border:2px solid #F9A8D4; border-radius:18px; padding:18px; margin-bottom:18px;">
+        <h4 style="font-size:1.12rem; font-weight:900; color:var(--berry-700); margin-bottom:12px;">📋 نصوص «منصة مدرستي» الجاهزة للنسخ الفوري:</h4>
+
+        <div style="margin-bottom:12px;">
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <strong>١. التهيئة (تظهر للطالبة):</strong>
+            <button class="btn-soft copy-madrasati-btn" data-copy-target="mdTahya" style="padding:3px 12px; font-size:0.82rem;">نسخ 📋</button>
+          </div>
+          <div id="mdTahya" style="background:#fff; padding:10px; border-radius:10px; font-size:0.9rem; font-weight:600;">أهلاً بكِ يا محاوِرة المستقبل! تابعي مقطع قناة عين المرفق، واستعدي لدخول استوديو «بصمة حوار» لنكتشف معاً: كيف نحوّل أي نقاش إلى حوار راقٍ ومقنع يوصلنا إلى الحقيقة؟</div>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <strong>٢. مفردات الدرس (كلمات فقط):</strong>
+            <button class="btn-soft copy-madrasati-btn" data-copy-target="mdVocab" style="padding:3px 12px; font-size:0.82rem;">نسخ 📋</button>
+          </div>
+          <div id="mdVocab" style="background:#fff; padding:10px; border-radius:10px; font-size:0.9rem; font-weight:600;">العلم بقضية الحوار، التدرج، الموضوعية، الأسلوب الوصفي، الأسلوب الاستنتاجي، الأسلوب الاستفهامي.</div>
+        </div>
+
+        <div style="margin-bottom:12px;">
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <strong>٣. إغلاق الدرس (موجه للطالبة):</strong>
+            <button class="btn-soft copy-madrasati-btn" data-copy-target="mdClose" style="padding:3px 12px; font-size:0.82rem;">نسخ 📋</button>
+          </div>
+          <div id="mdClose" style="background:#fff; padding:10px; border-radius:10px; font-size:0.9rem; font-weight:600;">ختاماً يا سفيرة الحوار الراقي، تذكري أن قوة الحوار تكمن في العلم والدليل الصادق والموضوعية والتواضع وحسن الاستماع، واختيار الأسلوب الأنسب (الوصفي أو الاستنتاجي أو الاستفهامي) لكسب القلوب والعقول.</div>
+        </div>
+
+        <div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+            <strong>٤. تعليمات المعلم (حد أقصى 500 حرف — مع عدّاد حي): <span id="teacherNotesCharCount" style="font-weight:900;"></span></strong>
+            <button class="btn-soft copy-madrasati-btn" data-copy-target="madrasatiTeacherNotes" style="padding:3px 12px; font-size:0.82rem;">نسخ 📋</button>
+          </div>
+          <textarea id="madrasatiTeacherNotes" rows="3" style="width:100%; padding:10px; border-radius:10px; border:1px solid #CBD5E1; font-family:inherit; font-size:0.9rem; font-weight:600;">عزيزتي الطالبة: اطلعي على فيديو قناة عين قبل الحصة، وأحضري كتاب الدراسات الاجتماعية (ص246-248)، وشاركي بفاعلية في أنشطة استوديو الحوار التفاعلي ومجموعات التمايز، ثم اختاري أحد مسارات الواجب المتمايز على المنصة.</textarea>
+        </div>
+      </div>
+
+      <!-- جدول تحقق البنود الـ17 لبطاقة الملاحظة الصفية -->
+      <div style="background:#F0FDFA; border:2px solid #5EEAD4; border-radius:18px; padding:18px;">
+        <h4 style="font-size:1.1rem; font-weight:900; color:#065F46; margin-bottom:10px;">✅ فحص بنود بطاقة الملاحظة الصفية الـ١٧ (جميعها محققة في الموقع للمستوى ٤):</h4>
+        <div style="font-size:0.88rem; font-weight:700; line-height:1.85; color:var(--ink-900);">
+          ✅ (١) مصادر متنوعة: فيديو عين + صور ثلاثية الأبعاد + ٦ ألعاب + أوراق عمل · ✅ (٢) إدارة الوقت: هيكل ٤٥ د + مؤقت بجرس · ✅ (٣) فرص متكافئة: الأعواد العشوائية + المعلمة والمذيعة الصغيرة · ✅ (٤) الخطة الزمنية: الوحدة ٨ والدرس ٣٤ موثقان · ✅ (٥) اتساق الاستراتيجيات مع النواتج: أهداف موحدة من التهيئة للتقويم الختامي · ✅ (٦) الفروق الفردية: ٤ مجموعات حسب الأنماط + جمل مساعدة + واجب ٣ مسارات · ✅ (٧) التعلم الإلكتروني: موقع تفاعلي + فيديو عين + نشاط AI تشغّله المعلمة · ✅ (٨) تطبيقات حياتية ورؤية ٢٠٣٠: مركز الملك عبدالعزيز للتواصل الحضاري ومواقف يومية · ✅ (٩) القراءة والكتابة والحساب: قراءة صامتة + كتابة لافتة + مسألة استطلاع الـ٣٠ طالبة · ✅ (١٠) التفكير العليا والنقد: محكمة النقد + فراير + السؤال المعكوس + ماذا لو · ✅ (١١) المهارات الاجتماعية: الميثاق الصفي + Rubric التعاون · ✅ (١٢) المهارات الرقمية: التثبت من المصادر الموثوقة · ✅ (١٣) التحفيز: نقاط + ٦ أوسمة + شهادة طباعة · ✅ (١٤) الاستمتاع: لعب أدوار + محاكي هندسة الصوت · ✅ (١٥) التقويم الثلاثي: شريط الذكريات + تكويني + تقويم الكتاب والمايك الذهبي · ✅ (١٦) تقويم متمايز: KWL + أرسلي سؤالاً · ✅ (١٧) التغذية الراجعة: كشف بالنقر وتفسير فوري + تذكرة خروج بتعليق مكتوب.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
