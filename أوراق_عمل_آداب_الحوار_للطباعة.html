@@ -3,126 +3,357 @@
 <head>
   <meta charset="UTF-8" />
   <title>أوراق عمل التمايز وبطاقات الخروج — درس آداب الحوار (أول متوسط)</title>
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <style>
+    @page { size: A4 portrait; margin: 10mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Tajawal', Arial, sans-serif; background: #F8FAFC; color: #1E1B4B; padding: 24px; line-height: 1.7; }
-    .print-bar { max-width: 900px; margin: 0 auto 20px; display: flex; justify-content: space-between; align-items: center; background: #fff; padding: 14px 20px; border-radius: 16px; border: 2px solid #DDD6FE; }
-    .print-btn { background: linear-gradient(135deg,#BE185D,#6D28D9); color: #fff; border: none; padding: 10px 24px; border-radius: 999px; font-family: inherit; font-weight: 800; font-size: 1rem; cursor: pointer; }
-    .sheet { max-width: 900px; margin: 0 auto 26px; background: #FFFFFF; border: 3px solid #C4B5FD; border-radius: 22px; padding: 26px; page-break-after: always; }
-    .sheet-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #DDD6FE; padding-bottom: 12px; margin-bottom: 16px; }
-    .badge { background: #FDF2F8; color: #9D174D; border: 1.5px solid #F9A8D4; padding: 4px 14px; border-radius: 999px; font-weight: 800; font-size: 0.9rem; }
-    h2 { font-size: 1.35rem; color: #6D28D9; }
-    .box { background: #FAF7FF; border: 1.8px solid #E2E8F0; border-radius: 14px; padding: 16px; margin-top: 12px; }
-    .lines { border-bottom: 1.5px dotted #94A3B8; height: 34px; margin-top: 8px; }
-    @media print { .print-bar { display: none; } body { background: #fff; padding: 0; } .sheet { margin-bottom: 0; box-shadow: none; } }
+    body {
+      font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+      background: #F8FAFC;
+      color: #1E1B4B;
+      padding: 16px;
+      line-height: 1.65;
+    }
+    .print-bar {
+      max-width: 820px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 14px;
+      border: 2px solid #C4B5FD;
+    }
+    .print-btn {
+      background: linear-gradient(135deg, #BE185D, #6D28D9);
+      color: #FFFFFF;
+      border: none;
+      padding: 9px 22px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto 22px;
+      background: #FFFFFF;
+      border: 3px solid #C4B5FD;
+      border-radius: 20px;
+      padding: 22px 24px;
+      page-break-after: always;
+      break-after: page;
+    }
+    .sheet:last-of-type {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    .sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #DDD6FE;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    .head-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2.5px solid #EC4899;
+    }
+    .badge {
+      background: #FDF2F8;
+      color: #9D174D;
+      border: 1.8px solid #F9A8D4;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      white-space: nowrap;
+    }
+    h2 { font-size: 1.32rem; color: #6D28D9; margin-bottom: 2px; }
+    .meta { font-size: 0.88rem; color: #475569; font-weight: 700; }
+    .names-box {
+      background: #F5F3FF;
+      border: 1.5px solid #DDD6FE;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .box {
+      background: #FAF7FF;
+      border: 1.8px solid #CBD5E1;
+      border-radius: 14px;
+      padding: 15px 16px;
+      margin-top: 12px;
+    }
+    .scene-img {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 2px solid #E2E8F0;
+      margin-bottom: 10px;
+    }
+    .lines {
+      border-bottom: 1.8px dotted #64748B;
+      height: 34px;
+      margin-top: 6px;
+    }
+    .footer-note {
+      margin-top: 16px;
+      padding-top: 10px;
+      border-top: 1.5px solid #E2E8F0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      color: #64748B;
+      font-weight: 700;
+    }
+    @media print {
+      .print-bar { display: none !important; }
+      body { background: #FFFFFF; padding: 0; }
+      .sheet { max-width: 100%; margin: 0; border-width: 2.5px; }
+    }
   </style>
 </head>
 <body>
   <div class="print-bar">
-    <div><strong>🖨️ مطبوعات درس «آداب الحوار» — الصف الأول المتوسط</strong> (٤ أوراق تمايز حسب الأنماط + بطاقات خروج للقص)</div>
-    <button class="print-btn" onclick="window.print()">طباعة المطبوعات فوراً 🖨️</button>
+    <div><strong>🖨️ مطبوعات درس «آداب الحوار» — الصف الأول المتوسط</strong> (٤ أوراق تمايز + بطاقات الخروج + مفتاح الإجابة)</div>
+    <button class="print-btn" onclick="window.print()">طباعة / حفظ كملف PDF 🖨️</button>
   </div>
 
-  <!-- ورقة ١: سمعي -->
-  <section class="sheet">
+  <!-- ================= الصفحة ١: النمط السمعي ================= -->
+  <section class="sheet" style="border-color:#F472B6;">
     <div class="sheet-head">
-      <div>
-        <h2>🎧 ورقة عمل (١): استوديو المذيعات</h2>
-        <div>المادة: الدراسات الاجتماعية · الدرس ٣٤: آداب الحوار · الزمن: ٥ دقائق</div>
+      <div class="head-right">
+        <img src="assets/host-layan.jpg" alt="ليان" class="avatar" />
+        <div>
+          <h2 style="color:#9D174D;">🎧 ورقة عمل (١): ورشة «استوديو المذيعات»</h2>
+          <div class="meta">الدراسات الاجتماعية · أول متوسط · الوحدة ٨: الحوار · الدرس ٣٤: آداب الحوار · الزمن: ٥ دقائق</div>
+        </div>
       </div>
-      <span class="badge">العمل التعاوني · مهمة واحدة</span>
+      <span class="badge">تعلّم تعاوني · مهمة واحدة</span>
     </div>
-    <p><strong>أسماء مبدعات المجموعة:</strong> ...............................................................................................</p>
-    <div class="box">
-      <strong>🎙️ نص الحوار الإذاعي القصير (تقرؤه مذيعة المجموعة بصوت معبّر):</strong>
-      <p style="margin-top:6px;">
-        <strong>سلمى:</strong> «لماذا تأخرنا في تسليم المشروع يا هند؟ أقترح أن نتفق على الفكرة الرئيسة أولاً قبل اختيار الألوان.»<br />
-        <strong>هند (تستمع بابتسامة وهدوء):</strong> «ملاحظة رائعة يا سلمى! ومعي إحصائية من كتابنا تدعم مقترحكِ تماماً.»
+
+    <div class="names-box">👑 أسماء مبدعات المجموعة: ..........................................................................................................</div>
+
+    <img src="assets/etiquette-morals-listening.jpg" alt="جلسة حوارية" class="scene-img" />
+
+    <div class="box" style="background:#FDF2F8; border-color:#F9A8D4;">
+      <strong style="color:#9D174D; font-size:1.03rem;">🎙️ نص الحوار الإذاعي القصير (تقرؤه مذيعة المجموعة بصوت واضح ومعبّر، وتنصت زميلاتها):</strong>
+      <p style="margin-top:8px; font-weight:700; font-size:1rem;">
+        • <strong>سلمى:</strong> «لماذا تأخرنا في تسليم المشروع يا هند؟ أقترح أن نتفق على الهدف الأساسي أولاً قبل اختيار الألوان والزخارف.»<br />
+        • <strong>هند (تستمع بابتسامة وهدوء):</strong> «ملاحظة رائعة وواضحة يا سلمى! ومعي إحصائية موثّقة من كتابنا تدعم مقترحكِ تماماً.»
       </p>
     </div>
+
     <div class="box">
-      <p><strong>١- أي أسلوب من أساليب الحوار الثلاثة بدأت به سلمى كلامها؟</strong> ..................................................</p>
-      <p style="margin-top:8px;"><strong>٢- أي مبدأ من آداب الحوار طبّقته سلمى حين طلبت البدء بالفكرة الرئيسة قبل الألوان؟</strong> ....................................</p>
-      <p style="margin-top:8px;"><strong>٣- استخرجي أدبين طبّقتهما هند في ردّها:</strong> ..................................................................................</p>
+      <p><strong>١- أي أسلوب من أساليب الحوار الثلاثة بدأت به «سلمى» حديثها؟</strong></p>
+      <div class="lines"></div>
+
+      <p style="margin-top:12px;"><strong>٢- أي مبدأ من آداب الحوار طبّقته «سلمى» حين طلبت الاتفاق على الهدف الأساسي قبل الفروع؟</strong></p>
+      <div class="lines"></div>
+
+      <p style="margin-top:12px;"><strong>٣- استخرجي أدبين من آداب وأخلاق الحوار طبّقتهما «هند» في ردّها الراقي:</strong></p>
+      <div class="lines"></div>
+    </div>
+
+    <div class="footer-note">
+      <span>🌟 معيار الإتقان: مشاركة جميع العضوات والالتزام بالوقت (٥ دقائق)</span>
+      <span>استوديو بصمة حوار 🎙️</span>
     </div>
   </section>
 
-  <!-- ورقة ٢: بصري (مع جمل مساعدة) -->
-  <section class="sheet">
+  <!-- ================= الصفحة ٢: النمط البصري ================= -->
+  <section class="sheet" style="border-color:#2DD4BF;">
     <div class="sheet-head">
-      <div>
-        <h2>🎨 ورقة عمل (٢): عدسة المصممات</h2>
-        <div>المادة: الدراسات الاجتماعية · الدرس ٣٤: آداب الحوار · الزمن: ٥ دقائق</div>
+      <div class="head-right">
+        <img src="assets/host-layan.jpg" alt="ليان" class="avatar" style="border-color:#0D9488;" />
+        <div>
+          <h2 style="color:#0F766E;">🎨 ورقة عمل (٢): ورشة «عدسة المصممات»</h2>
+          <div class="meta">الدراسات الاجتماعية · أول متوسط · الوحدة ٨: الحوار · الدرس ٣٤: آداب الحوار · الزمن: ٥ دقائق</div>
+        </div>
       </div>
-      <span class="badge">خريطة تصنيف بصرية</span>
-    </div>
-    <p><strong>أسماء مبدعات المجموعة:</strong> ...............................................................................................</p>
-    <p style="margin-top:8px; color:#0F766E; font-weight:800;">💡 جملة مساعدة: تذكّري أن أساليب الحوار في الكتاب ثلاثة (الوصفي، الاستنتاجي، الاستفهامي)، أما البقية فمن آداب وأخلاق الحوار!</p>
-    <div class="box" style="text-align:center; font-weight:800;">
-      البطاقات: [سرد القصص وضرب الأمثال] · [اعتدال الصوت] · [طرح الأسئلة] · [التواضع قولاً وعملاً] · [ترك الاستنتاج للطرف الآخر] · [الصدق والدليل]
-    </div>
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:14px;">
-      <div class="box">
-        <strong style="color:#9D174D;">🌸 العمود الأول: من آداب وأخلاق الحوار</strong>
-        <div class="lines"></div><div class="lines"></div><div class="lines"></div>
-      </div>
-      <div class="box">
-        <strong style="color:#0F766E;">🎯 العمود الثاني: من أساليب الحوار</strong>
-        <div class="lines"></div><div class="lines"></div><div class="lines"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ورقة ٣: كتابي -->
-  <section class="sheet">
-    <div class="sheet-head">
-      <div>
-        <h2>✍️ ورقة عمل (٣): منبر الكاتبات</h2>
-        <div>المادة: الدراسات الاجتماعية · الدرس ٣٤: آداب الحوار · الزمن: ٥ دقائق</div>
-      </div>
-      <span class="badge">إبداع كتابي</span>
-    </div>
-    <p><strong>أسماء مبدعات المجموعة:</strong> ...............................................................................................</p>
-    <div class="box">
-      <strong>📝 المهمة الواحدة:</strong> صمّمن عبارة إذاعية أو لافتة مدرسية من ٣ أسطر بعنوان <strong>«حواري يعكس رقيّي»</strong> تتضمن أدبين من آداب الحوار وتوظّف أحد أساليبه الثلاثة:
-      <div class="lines"></div>
-      <div class="lines"></div>
-      <div class="lines"></div>
-    </div>
-  </section>
-
-  <!-- ورقة ٤: حركي + بطاقات الخروج للقص -->
-  <section class="sheet">
-    <div class="sheet-head">
-      <div>
-        <h2>🎭 ورقة عمل (٤): مسرح المحاوِرات + 🎟️ بطاقات الخروج</h2>
-        <div>المادة: الدراسات الاجتماعية · الدرس ٣٤: آداب الحوار</div>
-      </div>
-      <span class="badge">لعب أدوار + تقويم فوري</span>
-    </div>
-    <div class="box" style="margin-bottom:20px;">
-      <strong>🎭 بطاقة مسرح المحاوِرات (دقيقة واحدة):</strong> مثّلن أمام زميلاتكنّ مشهداً من لقطتين حول اختيار موضوع مجلة الفصل:<br />
-      • اللقطة الأولى (١٥ ثانية): حوار يظهر فيه الحكم المسبق ورفع الصوت.<br />
-      • اللقطة الثانية (٤٥ ثانية): تصويب المشهد بتطبيق (اعتدال الصوت، التواضع، الدليل، والموضوعية).
+      <span class="badge" style="background:#F0FDFA; color:#0F766E; border-color:#5EEAD4;">تصنيف بصري · جمل مساعدة</span>
     </div>
 
-    <h3 style="margin-bottom:10px; color:#9D174D;">✂️ بطاقات الخروج (تُقص وتُوزع في نهاية الحصة وتُعاد بتعليق المعلمة المكتوب):</h3>
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
-      <div class="box" style="border:2px dashed #EC4899;">
-        <strong>🎟️ تذكرة خروج — اسم المبدعة: ........................</strong>
-        <p style="font-size:0.9rem; margin-top:4px;">س: اذكري أدبين من آداب الحوار وأسلوباً واحداً أعجبكِ اليوم:</p>
-        <p style="font-size:0.85rem; color:#64748B;">مساعدة: سأطبق أدب ............ و............، وأستخدم الأسلوب الـ............</p>
+    <div class="names-box" style="background:#F0FDFA; border-color:#99F6E4;">👑 أسماء مبدعات المجموعة: ..........................................................................................................</div>
+
+    <img src="assets/dialogue-styles-trio.jpg" alt="أساليب الحوار" class="scene-img" />
+
+    <div class="box" style="background:#ECFDF5; border-color:#6EE7B7;">
+      <strong style="color:#065F46;">💡 جملة مساعدة لدعمكنّ:</strong>
+      <span style="font-weight:700;">تذكّرن أن <strong>أساليب الحوار</strong> في المخطط (ص ٢٤٧) ثلاثة (الوصفي، الاستنتاجي، الاستفهامي)، وما عداها فهو من <strong>آداب وأخلاق الحوار</strong>!</span>
+    </div>
+
+    <div class="box" style="text-align:center; font-weight:800; font-size:1rem; background:#FFFBEB; border-color:#FCD34D;">
+      🃏 البطاقات الست المراد تصنيفها في الجدول أدناه:<br />
+      [سرد القصص وضرب الأمثال] · [اعتدال الصوت] · [طرح الأسئلة] · [التواضع قولاً وعملاً] · [ترك الاستنتاج للطرف الآخر] · [الصدق والدليل]
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px;">
+      <div class="box" style="border-color:#F472B6;">
+        <strong style="color:#9D174D; font-size:1.05rem;">🌸 العمود الأول: من آداب وأخلاق الحوار (٣ بطاقات)</strong>
         <div class="lines"></div>
-        <p style="font-size:0.85rem; margin-top:8px; color:#6D28D9;">💌 تعليق معلمتكِ الفخورة بكِ: ............................................</p>
-      </div>
-      <div class="box" style="border:2px dashed #EC4899;">
-        <strong>🎟️ تذكرة خروج — اسم المبدعة: ........................</strong>
-        <p style="font-size:0.9rem; margin-top:4px;">س: اذكري أدبين من آداب الحوار وأسلوباً واحداً أعجبكِ اليوم:</p>
-        <p style="font-size:0.85rem; color:#64748B;">مساعدة: سأطبق أدب ............ و............، وأستخدم الأسلوب الـ............</p>
         <div class="lines"></div>
-        <p style="font-size:0.85rem; margin-top:8px; color:#6D28D9;">💌 تعليق معلمتكِ الفخورة بكِ: ............................................</p>
+        <div class="lines"></div>
       </div>
+      <div class="box" style="border-color:#14B8A6;">
+        <strong style="color:#0F766E; font-size:1.05rem;">🎯 العمود الثاني: من أساليب الحوار (٣ بطاقات)</strong>
+        <div class="lines"></div>
+        <div class="lines"></div>
+        <div class="lines"></div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      <span>🌟 معيار الإتقان: تصنيف البطاقات الست في مكانها الصحيح بالتشاور</span>
+      <span>استوديو بصمة حوار 🎙️</span>
+    </div>
+  </section>
+
+  <!-- ================= الصفحة ٣: النمط الكتابي ================= -->
+  <section class="sheet" style="border-color:#A78BFA;">
+    <div class="sheet-head">
+      <div class="head-right">
+        <img src="assets/host-layan.jpg" alt="ليان" class="avatar" style="border-color:#7C3AED;" />
+        <div>
+          <h2 style="color:#6D28D9;">✍️ ورقة عمل (٣): ورشة «منبر الكاتبات»</h2>
+          <div class="meta">الدراسات الاجتماعية · أول متوسط · الوحدة ٨: الحوار · الدرس ٣٤: آداب الحوار · الزمن: ٥ دقائق</div>
+        </div>
+      </div>
+      <span class="badge" style="background:#F5F3FF; color:#6D28D9; border-color:#C4B5FD;">إبداع لغوي وكتابي</span>
+    </div>
+
+    <div class="names-box">👑 أسماء مبدعات المجموعة: ..........................................................................................................</div>
+
+    <img src="assets/etiquette-knowledge-truth.jpg" alt="العلم والموضوعية" class="scene-img" />
+
+    <div class="box" style="background:#F5F3FF; border-color:#C4B5FD;">
+      <strong style="color:#5B21B6; font-size:1.05rem;">📝 المهمة الواحدة المركّزة:</strong>
+      <p style="margin-top:6px; font-weight:700;">
+        اكتبن لافتة مدرسية أو رسالة إذاعية ملهمة من <strong>٣ أسطر</strong> بعنوان <strong>«حواري يعكس رقيّي»</strong> توجّهنها لطالبات مدرستكنّ، بحيث تتضمن <strong>أدبين من آداب الحوار</strong> وتوظّف <strong>أسلوباً واحداً من أساليب الحوار الثلاثة</strong> (سؤال استفهامي، أو مَثَل وصفي، أو عرض استنتاجي):
+      </p>
+    </div>
+
+    <div class="box" style="padding:22px; border:2.5px dashed #8B5CF6; background:#FFFFFF;">
+      <div style="text-align:center; font-weight:900; font-size:1.2rem; color:#9D174D; margin-bottom:10px;">✨ لافتة المجموعة: «حواري يعكس رقيّي» ✨</div>
+      <div class="lines" style="height:42px;"></div>
+      <div class="lines" style="height:42px;"></div>
+      <div class="lines" style="height:42px;"></div>
+      <p style="margin-top:14px; font-weight:800; color:#0F766E;">🔹 الأسلوب الحواري الذي وظّفناه في لافتتنا هو: ( ⬜ الوصفي · ⬜ الاستنتاجي · ⬜ الاستفهامي )</p>
+    </div>
+
+    <div class="footer-note">
+      <span>🌟 معيار الإتقان: وضوح الفكرة وسلامة الصياغة وتوظيف أدبين وأسلوب واحد</span>
+      <span>استوديو بصمة حوار 🎙️</span>
+    </div>
+  </section>
+
+  <!-- ================= الصفحة ٤: النمط الحركي + بطاقات الخروج ================= -->
+  <section class="sheet" style="border-color:#F59E0B;">
+    <div class="sheet-head">
+      <div class="head-right">
+        <img src="assets/host-layan.jpg" alt="ليان" class="avatar" style="border-color:#F59E0B;" />
+        <div>
+          <h2 style="color:#B45309;">🎭 ورقة عمل (٤): «مسرح المحاوِرات» + 🎟️ بطاقات الخروج</h2>
+          <div class="meta">الدراسات الاجتماعية · أول متوسط · الوحدة ٨: الحوار · الدرس ٣٤: آداب الحوار</div>
+        </div>
+      </div>
+      <span class="badge" style="background:#FFFBEB; color:#92400E; border-color:#FCD34D;">لعب أدوار + تقويم ختامي</span>
+    </div>
+
+    <div class="names-box" style="background:#FFFBEB; border-color:#FDE68A;">👑 أسماء بطلات المسرح: ..........................................................................................................</div>
+
+    <div class="box" style="background:#FFFBEB; border-color:#F59E0B; margin-bottom:16px;">
+      <strong style="color:#92400E; font-size:1.05rem;">🎭 المهمة التمثيلية الواحدة (دقيقة واحدة أمام الصف):</strong>
+      <p style="margin-top:6px; font-weight:700;">
+        مثّلن مشهداً قصيراً من لقطتين بين طالبتين تتحاوران حول «اختيار عنوان مجلة الفصل»:<br />
+        • <strong>اللقطة (أ) قبل آداب الحوار (١٥ ثانية):</strong> حوار يظهر فيه الحكم المسبق أو رفع الصوت أو المقاطعة.<br />
+        • <strong>اللقطة (ب) بعد آداب الحوار (٤٥ ثانية):</strong> إعادة المشهد نفسه بتطبيق <strong>(اعتدال الصوت، التواضع، الدليل، والموضوعية)</strong>.<br />
+        ✍️ الكلمات المفتاحية التي ستنطقنها في المشهد الصحيح: .............................................................................................
+      </p>
+    </div>
+
+    <h3 style="color:#9D174D; font-size:1.08rem; margin-bottom:8px;">✂️ بطاقات الخروج الفردية (تُقص وتُوزّع في نهاية الحصة وتُعاد بتعليق المعلمة المكتوب):</h3>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+      <div class="box" style="border:2px dashed #EC4899; margin-top:0;">
+        <strong style="color:#9D174D;">🎟️ تذكرة خروج — اسم المبدعة: ........................</strong>
+        <p style="font-size:0.88rem; font-weight:700; margin-top:4px;">س: اذكري أدبين من آداب الحوار وأسلوباً واحداً ستطبّقينه اليوم:</p>
+        <p style="font-size:0.8rem; color:#64748B;">مساعدة: سأحرص على ............ و............، بالأسلوب الـ............</p>
+        <div class="lines" style="height:28px;"></div>
+        <div class="lines" style="height:28px;"></div>
+        <p style="font-size:0.84rem; margin-top:8px; color:#6D28D9; font-weight:800;">💌 تعليق معلمتكِ: ...................................................</p>
+      </div>
+
+      <div class="box" style="border:2px dashed #EC4899; margin-top:0;">
+        <strong style="color:#9D174D;">🎟️ تذكرة خروج — اسم المبدعة: ........................</strong>
+        <p style="font-size:0.88rem; font-weight:700; margin-top:4px;">س: اذكري أدبين من آداب الحوار وأسلوباً واحداً ستطبّقينه اليوم:</p>
+        <p style="font-size:0.8rem; color:#64748B;">مساعدة: سأحرص على ............ و............، بالأسلوب الـ............</p>
+        <div class="lines" style="height:28px;"></div>
+        <div class="lines" style="height:28px;"></div>
+        <p style="font-size:0.84rem; margin-top:8px; color:#6D28D9; font-weight:800;">💌 تعليق معلمتكِ: ...................................................</p>
+      </div>
+
+      <div class="box" style="border:2px dashed #EC4899; margin-top:0;">
+        <strong style="color:#9D174D;">🎟️ تذكرة خروج — اسم المبدعة: ........................</strong>
+        <p style="font-size:0.88rem; font-weight:700; margin-top:4px;">س: اذكري أدبين من آداب الحوار وأسلوباً واحداً ستطبّقينه اليوم:</p>
+        <p style="font-size:0.8rem; color:#64748B;">مساعدة: سأحرص على ............ و............، بالأسلوب الـ............</p>
+        <div class="lines" style="height:28px;"></div>
+        <div class="lines" style="height:28px;"></div>
+        <p style="font-size:0.84rem; margin-top:8px; color:#6D28D9; font-weight:800;">💌 تعليق معلمتكِ: ...................................................</p>
+      </div>
+
+      <div class="box" style="border:2px dashed #EC4899; margin-top:0;">
+        <strong style="color:#9D174D;">🎟️ تذكرة خروج — اسم المبدعة: ........................</strong>
+        <p style="font-size:0.88rem; font-weight:700; margin-top:4px;">س: اذكري أدبين من آداب الحوار وأسلوباً واحداً ستطبّقينه اليوم:</p>
+        <p style="font-size:0.8rem; color:#64748B;">مساعدة: سأحرص على ............ و............، بالأسلوب الـ............</p>
+        <div class="lines" style="height:28px;"></div>
+        <div class="lines" style="height:28px;"></div>
+        <p style="font-size:0.84rem; margin-top:8px; color:#6D28D9; font-weight:800;">💌 تعليق معلمتكِ: ...................................................</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= الصفحة ٥: مفتاح الإجابة النموذجية للمعلمة ================= -->
+  <section class="sheet" style="border-color:#059669;">
+    <div class="sheet-head">
+      <div>
+        <h2 style="color:#065F46;">🔑 مفتاح الإجابات النموذجية (خاص بحقيبة المعلمة)</h2>
+        <div class="meta">مرجع سريع لتقويم أوراق التمايز الأربع وتقويم الكتاب المدرسي ص ٢٤٨</div>
+      </div>
+      <span class="badge" style="background:#DCFCE7; color:#065F46; border-color:#6EE7B7;">نسخة المعلمة 👩‍🏫</span>
+    </div>
+
+    <div class="box" style="background:#ECFDF5; border-color:#6EE7B7;">
+      <strong>١) حل ورقة «استوديو المذيعات» (سمعي):</strong><br />
+      • س١: الأسلوب الاستفهامي (لأنها بدأت بسؤال: لماذا تأخرنا؟).<br />
+      • س٢: التدرج والبدء بالأهم (البدء بالأصول قبل الفروع).<br />
+      • س٣: حسن الاستماع · الابتسامة والتواضع · الوضوح · الصدق والدليل.
+    </div>
+
+    <div class="box" style="background:#F0FDFA; border-color:#5EEAD4;">
+      <strong>٢) حل ورقة «عدسة المصممات» (بصري):</strong><br />
+      • عمود آداب وأخلاق الحوار: (اعتدال الصوت · التواضع قولاً وعملاً · الصدق والدليل).<br />
+      • عمود أساليب الحوار: (سرد القصص وضرب الأمثال [وصفي] · طرح الأسئلة [استفهامي] · ترك الاستنتاج للطرف الآخر [استنتاجي]).
+    </div>
+
+    <div class="box" style="background:#FDF2F8; border-color:#F9A8D4;">
+      <strong>٣) حل تقويم الدرس الرابع والثلاثين في كتاب الطالبة (ص ٢٤٨):</strong><br />
+      • <strong>س١ (أبرز آداب الحوار):</strong> ١- العلم (بقضية الحوار وبالشخص المقابل) · ٢- التدرج والبدء بالأهم · ٣- الصدق والدليل · ٤- الموضوعية · (٥- الوضوح · ٦- التزام أخلاق الحوار).<br />
+      • <strong>س٢ (صح وخطأ):</strong> أ (✓) · ب (✗) · ج (✗) · د (✗) · هـ (✓).<br />
+      • <strong>س٣ (فائدة التواضع بالقول والفعل):</strong> يكسر العناد والتعصب، ويكسب محبة الطرف الآخر واحترامه، ويهيئ النفس لتقبّل الأفكار والوصول إلى الحقيقة بودّ وصفاء.
     </div>
   </section>
 </body>
